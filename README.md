@@ -13,7 +13,7 @@ and socioeconomic factors across nine counties in the San Francisco Bay Area.
 
 ## How to Run the Code
 
-1. Open `Final_Project.ipynb` in Google Colab.
+1. Open `STA141B_Final_Project_Code.ipynb` file.
 2. Obtain a free Census API key by following the instructions on the
    [Census Data API website](https://www.census.gov/data/developers.html).
 3. Run the notebook from top to bottom.
