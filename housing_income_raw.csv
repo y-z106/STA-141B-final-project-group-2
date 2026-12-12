@@ -1,0 +1,1773 @@
+tract_name,median_home_value,median_household_income,state,county,tract,county_name
+Census Tract 4001; Alameda County; California,1790500,250001,06,001,400100,Alameda
+Census Tract 4002; Alameda County; California,1927600,208438,06,001,400200,Alameda
+Census Tract 4003; Alameda County; California,1751200,176618,06,001,400300,Alameda
+Census Tract 4004; Alameda County; California,1586700,165134,06,001,400400,Alameda
+Census Tract 4005; Alameda County; California,1404600,96641,06,001,400500,Alameda
+Census Tract 4006; Alameda County; California,1189600,139238,06,001,400600,Alameda
+Census Tract 4007; Alameda County; California,1103600,127083,06,001,400700,Alameda
+Census Tract 4008; Alameda County; California,1037500,145978,06,001,400800,Alameda
+Census Tract 4009; Alameda County; California,1129200,115673,06,001,400900,Alameda
+Census Tract 4010; Alameda County; California,927800,136728,06,001,401000,Alameda
+Census Tract 4011; Alameda County; California,1157100,96599,06,001,401100,Alameda
+Census Tract 4012; Alameda County; California,1301600,123750,06,001,401200,Alameda
+Census Tract 4013; Alameda County; California,639100,106938,06,001,401300,Alameda
+Census Tract 4014; Alameda County; California,889700,70208,06,001,401400,Alameda
+Census Tract 4015; Alameda County; California,798500,78598,06,001,401500,Alameda
+Census Tract 4016; Alameda County; California,745100,174414,06,001,401600,Alameda
+Census Tract 4017; Alameda County; California,757500,148387,06,001,401700,Alameda
+Census Tract 4018; Alameda County; California,1008700,68299,06,001,401800,Alameda
+Census Tract 4022; Alameda County; California,676400,125351,06,001,402200,Alameda
+Census Tract 4024; Alameda County; California,686600,40741,06,001,402400,Alameda
+Census Tract 4025; Alameda County; California,923100,36000,06,001,402500,Alameda
+Census Tract 4026; Alameda County; California,518900,47940,06,001,402600,Alameda
+Census Tract 4027; Alameda County; California,919400,88958,06,001,402700,Alameda
+Census Tract 4028.01; Alameda County; California,847000,50469,06,001,402801,Alameda
+Census Tract 4028.02; Alameda County; California,785700,19981,06,001,402802,Alameda
+Census Tract 4029; Alameda County; California,-666666666,66050,06,001,402900,Alameda
+Census Tract 4030; Alameda County; California,573000,58794,06,001,403000,Alameda
+Census Tract 4031; Alameda County; California,666700,139375,06,001,403100,Alameda
+Census Tract 4033.01; Alameda County; California,583300,40720,06,001,403301,Alameda
+Census Tract 4033.02; Alameda County; California,647100,144813,06,001,403302,Alameda
+Census Tract 4034.01; Alameda County; California,949000,70472,06,001,403401,Alameda
+Census Tract 4034.02; Alameda County; California,-666666666,103362,06,001,403402,Alameda
+Census Tract 4035.01; Alameda County; California,912300,127997,06,001,403501,Alameda
+Census Tract 4035.02; Alameda County; California,769000,115000,06,001,403502,Alameda
+Census Tract 4036; Alameda County; California,896400,103459,06,001,403600,Alameda
+Census Tract 4037.01; Alameda County; California,686000,94366,06,001,403701,Alameda
+Census Tract 4037.02; Alameda County; California,897100,117470,06,001,403702,Alameda
+Census Tract 4038; Alameda County; California,1515600,159917,06,001,403800,Alameda
+Census Tract 4039; Alameda County; California,573300,107219,06,001,403900,Alameda
+Census Tract 4040; Alameda County; California,866700,92500,06,001,404000,Alameda
+Census Tract 4041.01; Alameda County; California,1158400,125729,06,001,404101,Alameda
+Census Tract 4041.02; Alameda County; California,644100,110920,06,001,404102,Alameda
+Census Tract 4042; Alameda County; California,1761900,250001,06,001,404200,Alameda
+Census Tract 4043; Alameda County; California,2000001,232386,06,001,404300,Alameda
+Census Tract 4044; Alameda County; California,1412800,231597,06,001,404400,Alameda
+Census Tract 4045.01; Alameda County; California,2000001,250001,06,001,404501,Alameda
+Census Tract 4045.02; Alameda County; California,1420300,250001,06,001,404502,Alameda
+Census Tract 4046; Alameda County; California,1315700,233194,06,001,404600,Alameda
+Census Tract 4047; Alameda County; California,1571600,250001,06,001,404700,Alameda
+Census Tract 4048; Alameda County; California,1218800,101607,06,001,404800,Alameda
+Census Tract 4049; Alameda County; California,1219900,132849,06,001,404900,Alameda
+Census Tract 4050; Alameda County; California,1404000,136406,06,001,405000,Alameda
+Census Tract 4051; Alameda County; California,1900100,250001,06,001,405100,Alameda
+Census Tract 4052; Alameda County; California,1106400,131563,06,001,405200,Alameda
+Census Tract 4053.01; Alameda County; California,815800,110913,06,001,405301,Alameda
+Census Tract 4053.02; Alameda County; California,739600,61806,06,001,405302,Alameda
+Census Tract 4054.01; Alameda County; California,665200,76071,06,001,405401,Alameda
+Census Tract 4054.02; Alameda County; California,728400,38552,06,001,405402,Alameda
+Census Tract 4055; Alameda County; California,869700,92837,06,001,405500,Alameda
+Census Tract 4056; Alameda County; California,890900,95455,06,001,405600,Alameda
+Census Tract 4057; Alameda County; California,845300,89500,06,001,405700,Alameda
+Census Tract 4058; Alameda County; California,790500,68378,06,001,405800,Alameda
+Census Tract 4059.01; Alameda County; California,729000,53233,06,001,405901,Alameda
+Census Tract 4059.02; Alameda County; California,801800,78438,06,001,405902,Alameda
+Census Tract 4060; Alameda County; California,697100,60441,06,001,406000,Alameda
+Census Tract 4061; Alameda County; California,750000,73267,06,001,406100,Alameda
+Census Tract 4062.01; Alameda County; California,762300,74635,06,001,406201,Alameda
+Census Tract 4062.02; Alameda County; California,783200,68160,06,001,406202,Alameda
+Census Tract 4063; Alameda County; California,747300,68399,06,001,406300,Alameda
+Census Tract 4064; Alameda County; California,810900,80104,06,001,406400,Alameda
+Census Tract 4065; Alameda County; California,759200,75969,06,001,406500,Alameda
+Census Tract 4066.01; Alameda County; California,788300,80729,06,001,406601,Alameda
+Census Tract 4066.02; Alameda County; California,877700,74551,06,001,406602,Alameda
+Census Tract 4067; Alameda County; California,1175900,134087,06,001,406700,Alameda
+Census Tract 4068; Alameda County; California,1044000,127966,06,001,406800,Alameda
+Census Tract 4069; Alameda County; California,1097700,166579,06,001,406900,Alameda
+Census Tract 4070; Alameda County; California,720900,70956,06,001,407000,Alameda
+Census Tract 4071.01; Alameda County; California,669200,68636,06,001,407101,Alameda
+Census Tract 4071.02; Alameda County; California,696800,83125,06,001,407102,Alameda
+Census Tract 4072; Alameda County; California,613200,75993,06,001,407200,Alameda
+Census Tract 4073; Alameda County; California,565000,81917,06,001,407300,Alameda
+Census Tract 4074; Alameda County; California,632400,70991,06,001,407400,Alameda
+Census Tract 4075; Alameda County; California,517100,70588,06,001,407500,Alameda
+Census Tract 4076; Alameda County; California,839700,75132,06,001,407600,Alameda
+Census Tract 4077; Alameda County; California,922200,128011,06,001,407700,Alameda
+Census Tract 4078; Alameda County; California,897900,105179,06,001,407800,Alameda
+Census Tract 4079; Alameda County; California,1108800,89987,06,001,407900,Alameda
+Census Tract 4080; Alameda County; California,1298200,216989,06,001,408000,Alameda
+Census Tract 4081; Alameda County; California,1094800,189891,06,001,408100,Alameda
+Census Tract 4082; Alameda County; California,839100,86624,06,001,408200,Alameda
+Census Tract 4083; Alameda County; California,836500,148950,06,001,408300,Alameda
+Census Tract 4084; Alameda County; California,648000,76528,06,001,408400,Alameda
+Census Tract 4085; Alameda County; California,611200,57303,06,001,408500,Alameda
+Census Tract 4086; Alameda County; California,631200,77083,06,001,408600,Alameda
+Census Tract 4087; Alameda County; California,699900,53116,06,001,408700,Alameda
+Census Tract 4088; Alameda County; California,559100,42759,06,001,408800,Alameda
+Census Tract 4089; Alameda County; California,473100,48125,06,001,408900,Alameda
+Census Tract 4090; Alameda County; California,597000,75987,06,001,409000,Alameda
+Census Tract 4091; Alameda County; California,567500,85707,06,001,409100,Alameda
+Census Tract 4092; Alameda County; California,607100,85769,06,001,409200,Alameda
+Census Tract 4093; Alameda County; California,578100,68859,06,001,409300,Alameda
+Census Tract 4094; Alameda County; California,630600,88707,06,001,409400,Alameda
+Census Tract 4095; Alameda County; California,460500,69583,06,001,409500,Alameda
+Census Tract 4096; Alameda County; California,537500,62903,06,001,409600,Alameda
+Census Tract 4097; Alameda County; California,583800,37237,06,001,409700,Alameda
+Census Tract 4098; Alameda County; California,913100,115650,06,001,409800,Alameda
+Census Tract 4099; Alameda County; California,1082900,203385,06,001,409900,Alameda
+Census Tract 4100; Alameda County; California,1131200,188203,06,001,410000,Alameda
+Census Tract 4101; Alameda County; California,706000,86813,06,001,410100,Alameda
+Census Tract 4102; Alameda County; California,634800,81075,06,001,410200,Alameda
+Census Tract 4103; Alameda County; California,617500,61914,06,001,410300,Alameda
+Census Tract 4104; Alameda County; California,653300,108438,06,001,410400,Alameda
+Census Tract 4105; Alameda County; California,1482100,58991,06,001,410500,Alameda
+Census Tract 4201; Alameda County; California,1314700,197813,06,001,420100,Alameda
+Census Tract 4202; Alameda County; California,1070300,164063,06,001,420200,Alameda
+Census Tract 4203.01; Alameda County; California,631100,129667,06,001,420301,Alameda
+Census Tract 4203.02; Alameda County; California,1068500,131964,06,001,420302,Alameda
+Census Tract 4204.01; Alameda County; California,-666666666,92344,06,001,420401,Alameda
+Census Tract 4204.02; Alameda County; California,-666666666,98059,06,001,420402,Alameda
+Census Tract 4205; Alameda County; California,1246000,137105,06,001,420500,Alameda
+Census Tract 4206; Alameda County; California,1573600,199091,06,001,420600,Alameda
+Census Tract 4211; Alameda County; California,1725700,250001,06,001,421100,Alameda
+Census Tract 4212; Alameda County; California,1960800,250001,06,001,421200,Alameda
+Census Tract 4213; Alameda County; California,1575200,148235,06,001,421300,Alameda
+Census Tract 4214; Alameda County; California,1662300,226250,06,001,421400,Alameda
+Census Tract 4215; Alameda County; California,1644000,226181,06,001,421500,Alameda
+Census Tract 4216; Alameda County; California,1387000,232344,06,001,421600,Alameda
+Census Tract 4217; Alameda County; California,1527300,115139,06,001,421700,Alameda
+Census Tract 4218; Alameda County; California,1522000,183467,06,001,421800,Alameda
+Census Tract 4219; Alameda County; California,1338300,154219,06,001,421900,Alameda
+Census Tract 4220; Alameda County; California,973000,116779,06,001,422000,Alameda
+Census Tract 4221; Alameda County; California,1022500,139250,06,001,422100,Alameda
+Census Tract 4222; Alameda County; California,1235200,99379,06,001,422200,Alameda
+Census Tract 4223; Alameda County; California,1544000,86071,06,001,422300,Alameda
+Census Tract 4224; Alameda County; California,1184100,88902,06,001,422400,Alameda
+Census Tract 4225; Alameda County; California,1201800,53041,06,001,422500,Alameda
+Census Tract 4227; Alameda County; California,1202700,-666666666,06,001,422700,Alameda
+Census Tract 4228; Alameda County; California,-666666666,32026,06,001,422800,Alameda
+Census Tract 4229.01; Alameda County; California,-666666666,35917,06,001,422901,Alameda
+Census Tract 4229.02; Alameda County; California,-666666666,60078,06,001,422902,Alameda
+Census Tract 4230; Alameda County; California,1353400,110536,06,001,423000,Alameda
+Census Tract 4231; Alameda County; California,1159900,54787,06,001,423100,Alameda
+Census Tract 4232; Alameda County; California,1221700,60563,06,001,423200,Alameda
+Census Tract 4233; Alameda County; California,1101900,101571,06,001,423300,Alameda
+Census Tract 4234; Alameda County; California,1362400,145789,06,001,423400,Alameda
+Census Tract 4235; Alameda County; California,1162700,103702,06,001,423500,Alameda
+Census Tract 4236.01; Alameda County; California,1421900,166310,06,001,423601,Alameda
+Census Tract 4236.02; Alameda County; California,909500,53952,06,001,423602,Alameda
+Census Tract 4237; Alameda County; California,2000001,95833,06,001,423700,Alameda
+Census Tract 4238; Alameda County; California,2000001,184871,06,001,423800,Alameda
+Census Tract 4239.01; Alameda County; California,1170000,136607,06,001,423901,Alameda
+Census Tract 4239.02; Alameda County; California,1497200,165893,06,001,423902,Alameda
+Census Tract 4240.01; Alameda County; California,1197500,82125,06,001,424001,Alameda
+Census Tract 4240.02; Alameda County; California,1233500,105813,06,001,424002,Alameda
+Census Tract 4251.01; Alameda County; California,516000,95435,06,001,425101,Alameda
+Census Tract 4251.02; Alameda County; California,642100,134044,06,001,425102,Alameda
+Census Tract 4251.03; Alameda County; California,775700,126111,06,001,425103,Alameda
+Census Tract 4251.04; Alameda County; California,540100,101341,06,001,425104,Alameda
+Census Tract 4261; Alameda County; California,2000001,250001,06,001,426100,Alameda
+Census Tract 4262; Alameda County; California,2000001,250001,06,001,426200,Alameda
+Census Tract 4271; Alameda County; California,1429500,233846,06,001,427100,Alameda
+Census Tract 4272; Alameda County; California,1106900,110926,06,001,427200,Alameda
+Census Tract 4273; Alameda County; California,1166500,141594,06,001,427300,Alameda
+Census Tract 4276; Alameda County; California,731100,99561,06,001,427600,Alameda
+Census Tract 4277; Alameda County; California,1207400,107083,06,001,427700,Alameda
+Census Tract 4278; Alameda County; California,1386000,143636,06,001,427800,Alameda
+Census Tract 4279; Alameda County; California,1380200,111713,06,001,427900,Alameda
+Census Tract 4280; Alameda County; California,750000,91354,06,001,428000,Alameda
+Census Tract 4281; Alameda County; California,1480800,166274,06,001,428100,Alameda
+Census Tract 4282; Alameda County; California,1357100,120875,06,001,428200,Alameda
+Census Tract 4283.01; Alameda County; California,989200,177551,06,001,428301,Alameda
+Census Tract 4283.02; Alameda County; California,1439900,192198,06,001,428302,Alameda
+Census Tract 4284; Alameda County; California,1047700,108681,06,001,428400,Alameda
+Census Tract 4285; Alameda County; California,957100,169125,06,001,428500,Alameda
+Census Tract 4286; Alameda County; California,1010800,128500,06,001,428600,Alameda
+Census Tract 4287; Alameda County; California,1426900,191528,06,001,428700,Alameda
+Census Tract 4301.01; Alameda County; California,1366600,214477,06,001,430101,Alameda
+Census Tract 4301.02; Alameda County; California,1263100,192426,06,001,430102,Alameda
+Census Tract 4302; Alameda County; California,1229900,181136,06,001,430200,Alameda
+Census Tract 4303; Alameda County; California,1200900,175772,06,001,430300,Alameda
+Census Tract 4304; Alameda County; California,1165100,193958,06,001,430400,Alameda
+Census Tract 4305; Alameda County; California,908200,114408,06,001,430500,Alameda
+Census Tract 4306; Alameda County; California,1094800,193606,06,001,430600,Alameda
+Census Tract 4307; Alameda County; California,1098400,145521,06,001,430700,Alameda
+Census Tract 4308; Alameda County; California,1002200,106016,06,001,430800,Alameda
+Census Tract 4309; Alameda County; California,910400,120000,06,001,430900,Alameda
+Census Tract 4310; Alameda County; California,814500,103750,06,001,431000,Alameda
+Census Tract 4311; Alameda County; California,821200,106473,06,001,431100,Alameda
+Census Tract 4312; Alameda County; California,776100,122872,06,001,431200,Alameda
+Census Tract 4321; Alameda County; California,1064000,188409,06,001,432100,Alameda
+Census Tract 4322; Alameda County; California,994100,85000,06,001,432200,Alameda
+Census Tract 4323; Alameda County; California,867700,147188,06,001,432300,Alameda
+Census Tract 4324; Alameda County; California,698800,100000,06,001,432400,Alameda
+Census Tract 4325.01; Alameda County; California,794000,112059,06,001,432501,Alameda
+Census Tract 4325.02; Alameda County; California,767600,104089,06,001,432502,Alameda
+Census Tract 4326.01; Alameda County; California,560200,91835,06,001,432601,Alameda
+Census Tract 4326.02; Alameda County; California,740100,105750,06,001,432602,Alameda
+Census Tract 4327; Alameda County; California,1010000,133850,06,001,432700,Alameda
+Census Tract 4328; Alameda County; California,1118400,134211,06,001,432800,Alameda
+Census Tract 4330; Alameda County; California,781200,102555,06,001,433000,Alameda
+Census Tract 4331.02; Alameda County; California,847800,106563,06,001,433102,Alameda
+Census Tract 4331.03; Alameda County; California,563100,78081,06,001,433103,Alameda
+Census Tract 4331.04; Alameda County; California,641900,74589,06,001,433104,Alameda
+Census Tract 4332; Alameda County; California,850700,95048,06,001,433200,Alameda
+Census Tract 4333; Alameda County; California,853700,102841,06,001,433300,Alameda
+Census Tract 4334; Alameda County; California,780700,135536,06,001,433400,Alameda
+Census Tract 4335; Alameda County; California,840400,79868,06,001,433500,Alameda
+Census Tract 4336; Alameda County; California,839900,98508,06,001,433600,Alameda
+Census Tract 4337; Alameda County; California,804200,84107,06,001,433700,Alameda
+Census Tract 4338.01; Alameda County; California,692400,102500,06,001,433801,Alameda
+Census Tract 4338.02; Alameda County; California,836000,90739,06,001,433802,Alameda
+Census Tract 4339; Alameda County; California,683600,80854,06,001,433900,Alameda
+Census Tract 4340; Alameda County; California,712000,52160,06,001,434000,Alameda
+Census Tract 4351.02; Alameda County; California,1030800,134902,06,001,435102,Alameda
+Census Tract 4351.03; Alameda County; California,1506100,189638,06,001,435103,Alameda
+Census Tract 4351.04; Alameda County; California,870300,123049,06,001,435104,Alameda
+Census Tract 4352; Alameda County; California,953600,142574,06,001,435200,Alameda
+Census Tract 4353; Alameda County; California,841700,104909,06,001,435300,Alameda
+Census Tract 4354; Alameda County; California,781300,113177,06,001,435400,Alameda
+Census Tract 4355; Alameda County; California,810300,77981,06,001,435500,Alameda
+Census Tract 4356.01; Alameda County; California,768500,76895,06,001,435601,Alameda
+Census Tract 4356.02; Alameda County; California,660700,86447,06,001,435602,Alameda
+Census Tract 4357; Alameda County; California,814000,103106,06,001,435700,Alameda
+Census Tract 4358; Alameda County; California,849800,118835,06,001,435800,Alameda
+Census Tract 4359; Alameda County; California,854900,117891,06,001,435900,Alameda
+Census Tract 4360; Alameda County; California,848500,128333,06,001,436000,Alameda
+Census Tract 4361; Alameda County; California,840600,99000,06,001,436100,Alameda
+Census Tract 4362; Alameda County; California,675000,90595,06,001,436200,Alameda
+Census Tract 4363.01; Alameda County; California,893700,187333,06,001,436301,Alameda
+Census Tract 4363.02; Alameda County; California,663200,96233,06,001,436302,Alameda
+Census Tract 4364.02; Alameda County; California,1226300,176750,06,001,436402,Alameda
+Census Tract 4364.03; Alameda County; California,808500,90764,06,001,436403,Alameda
+Census Tract 4364.04; Alameda County; California,928400,158171,06,001,436404,Alameda
+Census Tract 4365; Alameda County; California,823600,91341,06,001,436500,Alameda
+Census Tract 4366.01; Alameda County; California,795100,72201,06,001,436601,Alameda
+Census Tract 4366.02; Alameda County; California,773900,92646,06,001,436602,Alameda
+Census Tract 4367; Alameda County; California,680600,127652,06,001,436700,Alameda
+Census Tract 4368; Alameda County; California,845500,100163,06,001,436800,Alameda
+Census Tract 4369; Alameda County; California,817900,107292,06,001,436900,Alameda
+Census Tract 4370; Alameda County; California,873800,148750,06,001,437000,Alameda
+Census Tract 4371.01; Alameda County; California,1100500,156462,06,001,437101,Alameda
+Census Tract 4371.02; Alameda County; California,710000,82147,06,001,437102,Alameda
+Census Tract 4372; Alameda County; California,875700,101250,06,001,437200,Alameda
+Census Tract 4373; Alameda County; California,895400,64935,06,001,437300,Alameda
+Census Tract 4374; Alameda County; California,829900,124800,06,001,437400,Alameda
+Census Tract 4375; Alameda County; California,867800,89688,06,001,437500,Alameda
+Census Tract 4376; Alameda County; California,792400,106528,06,001,437600,Alameda
+Census Tract 4377.01; Alameda County; California,630000,79913,06,001,437701,Alameda
+Census Tract 4377.02; Alameda County; California,1113300,88482,06,001,437702,Alameda
+Census Tract 4378; Alameda County; California,833800,123125,06,001,437800,Alameda
+Census Tract 4379; Alameda County; California,948700,97143,06,001,437900,Alameda
+Census Tract 4380; Alameda County; California,939000,132361,06,001,438000,Alameda
+Census Tract 4381; Alameda County; California,962700,169833,06,001,438100,Alameda
+Census Tract 4382.01; Alameda County; California,553600,101641,06,001,438201,Alameda
+Census Tract 4382.03; Alameda County; California,701900,112727,06,001,438203,Alameda
+Census Tract 4382.04; Alameda County; California,398400,106270,06,001,438204,Alameda
+Census Tract 4383; Alameda County; California,849200,163906,06,001,438300,Alameda
+Census Tract 4384; Alameda County; California,637000,105987,06,001,438400,Alameda
+Census Tract 4401; Alameda County; California,704900,111607,06,001,440100,Alameda
+Census Tract 4402; Alameda County; California,854400,112962,06,001,440200,Alameda
+Census Tract 4403.01; Alameda County; California,1014200,112458,06,001,440301,Alameda
+Census Tract 4403.04; Alameda County; California,1059800,119732,06,001,440304,Alameda
+Census Tract 4403.05; Alameda County; California,1246600,179231,06,001,440305,Alameda
+Census Tract 4403.06; Alameda County; California,838300,100417,06,001,440306,Alameda
+Census Tract 4403.07; Alameda County; California,825300,127202,06,001,440307,Alameda
+Census Tract 4403.08; Alameda County; California,1159200,98068,06,001,440308,Alameda
+Census Tract 4403.31; Alameda County; California,974300,114126,06,001,440331,Alameda
+Census Tract 4403.32; Alameda County; California,1695600,158050,06,001,440332,Alameda
+Census Tract 4403.33; Alameda County; California,1074600,114760,06,001,440333,Alameda
+Census Tract 4403.34; Alameda County; California,1117000,166875,06,001,440334,Alameda
+Census Tract 4403.36; Alameda County; California,1010000,153699,06,001,440336,Alameda
+Census Tract 4403.37; Alameda County; California,1512900,250001,06,001,440337,Alameda
+Census Tract 4403.38; Alameda County; California,984000,138204,06,001,440338,Alameda
+Census Tract 4411; Alameda County; California,1403800,169113,06,001,441100,Alameda
+Census Tract 4412; Alameda County; California,1373500,175000,06,001,441200,Alameda
+Census Tract 4413.01; Alameda County; California,1667300,183449,06,001,441301,Alameda
+Census Tract 4413.02; Alameda County; California,1494500,203786,06,001,441302,Alameda
+Census Tract 4414.01; Alameda County; California,1242300,192500,06,001,441401,Alameda
+Census Tract 4414.02; Alameda County; California,1554400,177472,06,001,441402,Alameda
+Census Tract 4415.01; Alameda County; California,1498200,230417,06,001,441501,Alameda
+Census Tract 4415.03; Alameda County; California,1518500,250001,06,001,441503,Alameda
+Census Tract 4415.21; Alameda County; California,1389300,199254,06,001,441521,Alameda
+Census Tract 4415.22; Alameda County; California,1225800,208160,06,001,441522,Alameda
+Census Tract 4415.23; Alameda County; California,1071700,184936,06,001,441523,Alameda
+Census Tract 4415.24; Alameda County; California,1461700,250001,06,001,441524,Alameda
+Census Tract 4415.25; Alameda County; California,1228400,230268,06,001,441525,Alameda
+Census Tract 4416.01; Alameda County; California,1217100,164167,06,001,441601,Alameda
+Census Tract 4416.02; Alameda County; California,1230100,137413,06,001,441602,Alameda
+Census Tract 4417.01; Alameda County; California,1231500,164306,06,001,441701,Alameda
+Census Tract 4417.02; Alameda County; California,713800,113125,06,001,441702,Alameda
+Census Tract 4418; Alameda County; California,1211300,184019,06,001,441800,Alameda
+Census Tract 4419.21; Alameda County; California,1212500,159012,06,001,441921,Alameda
+Census Tract 4419.23; Alameda County; California,1032800,130725,06,001,441923,Alameda
+Census Tract 4419.24; Alameda County; California,1075700,190826,06,001,441924,Alameda
+Census Tract 4419.26; Alameda County; California,931700,118083,06,001,441926,Alameda
+Census Tract 4419.27; Alameda County; California,1018400,149056,06,001,441927,Alameda
+Census Tract 4419.28; Alameda County; California,949700,167083,06,001,441928,Alameda
+Census Tract 4419.29; Alameda County; California,616900,121434,06,001,441929,Alameda
+Census Tract 4420; Alameda County; California,2000001,227011,06,001,442000,Alameda
+Census Tract 4421; Alameda County; California,1837600,243370,06,001,442100,Alameda
+Census Tract 4422; Alameda County; California,2000001,250001,06,001,442200,Alameda
+Census Tract 4423.01; Alameda County; California,1307600,146623,06,001,442301,Alameda
+Census Tract 4423.02; Alameda County; California,1160400,119745,06,001,442302,Alameda
+Census Tract 4424; Alameda County; California,1154100,125179,06,001,442400,Alameda
+Census Tract 4425.01; Alameda County; California,1203000,126875,06,001,442501,Alameda
+Census Tract 4425.02; Alameda County; California,1054400,140069,06,001,442502,Alameda
+Census Tract 4426.01; Alameda County; California,1541800,137051,06,001,442601,Alameda
+Census Tract 4426.02; Alameda County; California,1558800,146908,06,001,442602,Alameda
+Census Tract 4427; Alameda County; California,1520500,209625,06,001,442700,Alameda
+Census Tract 4428; Alameda County; California,1114100,179844,06,001,442800,Alameda
+Census Tract 4429; Alameda County; California,1289900,172308,06,001,442900,Alameda
+Census Tract 4430.01; Alameda County; California,1250000,158095,06,001,443001,Alameda
+Census Tract 4430.02; Alameda County; California,1181900,135313,06,001,443002,Alameda
+Census Tract 4431.02; Alameda County; California,1952700,249375,06,001,443102,Alameda
+Census Tract 4431.03; Alameda County; California,2000001,250001,06,001,443103,Alameda
+Census Tract 4431.04; Alameda County; California,1907300,210369,06,001,443104,Alameda
+Census Tract 4431.05; Alameda County; California,2000001,248185,06,001,443105,Alameda
+Census Tract 4432; Alameda County; California,2000001,250001,06,001,443200,Alameda
+Census Tract 4433.01; Alameda County; California,1757400,250001,06,001,443301,Alameda
+Census Tract 4433.21; Alameda County; California,810500,145313,06,001,443321,Alameda
+Census Tract 4433.22; Alameda County; California,1667600,207083,06,001,443322,Alameda
+Census Tract 4441; Alameda County; California,1323600,167523,06,001,444100,Alameda
+Census Tract 4442; Alameda County; California,1066600,133646,06,001,444200,Alameda
+Census Tract 4443.01; Alameda County; California,1184100,201815,06,001,444301,Alameda
+Census Tract 4443.03; Alameda County; California,-666666666,-666666666,06,001,444303,Alameda
+Census Tract 4443.04; Alameda County; California,1295600,248029,06,001,444304,Alameda
+Census Tract 4444; Alameda County; California,865100,102853,06,001,444400,Alameda
+Census Tract 4445; Alameda County; California,1046400,163114,06,001,444500,Alameda
+Census Tract 4446.01; Alameda County; California,1165000,224722,06,001,444601,Alameda
+Census Tract 4446.02; Alameda County; California,977800,202619,06,001,444602,Alameda
+Census Tract 4501.01; Alameda County; California,1116300,146000,06,001,450101,Alameda
+Census Tract 4501.02; Alameda County; California,1288100,239250,06,001,450102,Alameda
+Census Tract 4502; Alameda County; California,931500,132208,06,001,450200,Alameda
+Census Tract 4503; Alameda County; California,1090900,155423,06,001,450300,Alameda
+Census Tract 4504; Alameda County; California,1145300,201458,06,001,450400,Alameda
+Census Tract 4505.01; Alameda County; California,1092400,175000,06,001,450501,Alameda
+Census Tract 4505.02; Alameda County; California,1475300,222156,06,001,450502,Alameda
+Census Tract 4506.01; Alameda County; California,2000001,231696,06,001,450601,Alameda
+Census Tract 4506.03; Alameda County; California,1325500,225385,06,001,450603,Alameda
+Census Tract 4506.04; Alameda County; California,1654100,167460,06,001,450604,Alameda
+Census Tract 4506.05; Alameda County; California,1490900,198500,06,001,450605,Alameda
+Census Tract 4506.06; Alameda County; California,1692200,238723,06,001,450606,Alameda
+Census Tract 4506.07; Alameda County; California,1601100,103682,06,001,450607,Alameda
+Census Tract 4506.08; Alameda County; California,1760000,219329,06,001,450608,Alameda
+Census Tract 4506.09; Alameda County; California,1321300,168972,06,001,450609,Alameda
+Census Tract 4507.01; Alameda County; California,2000001,250001,06,001,450701,Alameda
+Census Tract 4507.41; Alameda County; California,1636300,203321,06,001,450741,Alameda
+Census Tract 4507.42; Alameda County; California,1093900,153900,06,001,450742,Alameda
+Census Tract 4507.43; Alameda County; California,1056900,169415,06,001,450743,Alameda
+Census Tract 4507.44; Alameda County; California,1429900,216992,06,001,450744,Alameda
+Census Tract 4507.45; Alameda County; California,1355700,198147,06,001,450745,Alameda
+Census Tract 4507.46; Alameda County; California,1341800,212607,06,001,450746,Alameda
+Census Tract 4507.50; Alameda County; California,984200,167063,06,001,450750,Alameda
+Census Tract 4507.51; Alameda County; California,1653300,250001,06,001,450751,Alameda
+Census Tract 4507.52; Alameda County; California,1719100,250001,06,001,450752,Alameda
+Census Tract 4511.02; Alameda County; California,1760400,250001,06,001,451102,Alameda
+Census Tract 4511.03; Alameda County; California,1985600,250001,06,001,451103,Alameda
+Census Tract 4511.04; Alameda County; California,1116500,183846,06,001,451104,Alameda
+Census Tract 4512.01; Alameda County; California,932000,110964,06,001,451201,Alameda
+Census Tract 4512.02; Alameda County; California,954600,178984,06,001,451202,Alameda
+Census Tract 4513; Alameda County; California,1095200,158762,06,001,451300,Alameda
+Census Tract 4514.01; Alameda County; California,1094700,120610,06,001,451401,Alameda
+Census Tract 4514.03; Alameda County; California,954100,178516,06,001,451403,Alameda
+Census Tract 4514.04; Alameda County; California,864000,121912,06,001,451404,Alameda
+Census Tract 4515.01; Alameda County; California,1346500,176042,06,001,451501,Alameda
+Census Tract 4515.03; Alameda County; California,1052900,182452,06,001,451503,Alameda
+Census Tract 4515.04; Alameda County; California,1075000,206136,06,001,451504,Alameda
+Census Tract 4515.05; Alameda County; California,1193800,239318,06,001,451505,Alameda
+Census Tract 4515.06; Alameda County; California,1041400,119757,06,001,451506,Alameda
+Census Tract 4516.01; Alameda County; California,1576800,208031,06,001,451601,Alameda
+Census Tract 4516.02; Alameda County; California,1121800,138837,06,001,451602,Alameda
+Census Tract 4517.01; Alameda County; California,1118900,218443,06,001,451701,Alameda
+Census Tract 4517.03; Alameda County; California,1252700,208028,06,001,451703,Alameda
+Census Tract 4517.04; Alameda County; California,1232300,158981,06,001,451704,Alameda
+Census Tract 9819; Alameda County; California,-666666666,-666666666,06,001,981900,Alameda
+Census Tract 9820; Alameda County; California,1056300,137750,06,001,982000,Alameda
+Census Tract 9821; Alameda County; California,-666666666,152250,06,001,982100,Alameda
+Census Tract 9832; Alameda County; California,898900,196688,06,001,983200,Alameda
+Census Tract 9900; Alameda County; California,-666666666,-666666666,06,001,990000,Alameda
+Census Tract 3010; Contra Costa County; California,752400,85198,06,013,301000,Contra Costa
+Census Tract 3020.05; Contra Costa County; California,568000,93032,06,013,302005,Contra Costa
+Census Tract 3020.06; Contra Costa County; California,615800,137639,06,013,302006,Contra Costa
+Census Tract 3020.07; Contra Costa County; California,626800,138346,06,013,302007,Contra Costa
+Census Tract 3020.09; Contra Costa County; California,757500,119262,06,013,302009,Contra Costa
+Census Tract 3020.11; Contra Costa County; California,759300,143629,06,013,302011,Contra Costa
+Census Tract 3020.12; Contra Costa County; California,658600,175188,06,013,302012,Contra Costa
+Census Tract 3020.13; Contra Costa County; California,724700,151641,06,013,302013,Contra Costa
+Census Tract 3020.14; Contra Costa County; California,673500,149329,06,013,302014,Contra Costa
+Census Tract 3031.04; Contra Costa County; California,916000,152571,06,013,303104,Contra Costa
+Census Tract 3031.05; Contra Costa County; California,734200,165625,06,013,303105,Contra Costa
+Census Tract 3031.06; Contra Costa County; California,716500,119806,06,013,303106,Contra Costa
+Census Tract 3031.07; Contra Costa County; California,795200,140812,06,013,303107,Contra Costa
+Census Tract 3032.02; Contra Costa County; California,863300,141944,06,013,303202,Contra Costa
+Census Tract 3032.04; Contra Costa County; California,668600,130227,06,013,303204,Contra Costa
+Census Tract 3032.06; Contra Costa County; California,873400,152188,06,013,303206,Contra Costa
+Census Tract 3032.07; Contra Costa County; California,663000,126895,06,013,303207,Contra Costa
+Census Tract 3032.08; Contra Costa County; California,805000,146250,06,013,303208,Contra Costa
+Census Tract 3032.09; Contra Costa County; California,928200,141950,06,013,303209,Contra Costa
+Census Tract 3032.10; Contra Costa County; California,752400,99814,06,013,303210,Contra Costa
+Census Tract 3032.11; Contra Costa County; California,841600,163385,06,013,303211,Contra Costa
+Census Tract 3040.01; Contra Costa County; California,971900,156941,06,013,304001,Contra Costa
+Census Tract 3040.02; Contra Costa County; California,716400,76526,06,013,304002,Contra Costa
+Census Tract 3040.03; Contra Costa County; California,790900,126050,06,013,304003,Contra Costa
+Census Tract 3040.04; Contra Costa County; California,980100,137232,06,013,304004,Contra Costa
+Census Tract 3040.06; Contra Costa County; California,793100,167208,06,013,304006,Contra Costa
+Census Tract 3040.07; Contra Costa County; California,775000,158556,06,013,304007,Contra Costa
+Census Tract 3050; Contra Costa County; California,483800,65000,06,013,305000,Contra Costa
+Census Tract 3060.02; Contra Costa County; California,605400,107810,06,013,306002,Contra Costa
+Census Tract 3060.03; Contra Costa County; California,490700,62981,06,013,306003,Contra Costa
+Census Tract 3060.04; Contra Costa County; California,558700,102404,06,013,306004,Contra Costa
+Census Tract 3071.01; Contra Costa County; California,606100,96153,06,013,307101,Contra Costa
+Census Tract 3071.02; Contra Costa County; California,498600,80855,06,013,307102,Contra Costa
+Census Tract 3072.01; Contra Costa County; California,519000,63162,06,013,307201,Contra Costa
+Census Tract 3072.02; Contra Costa County; California,293900,64234,06,013,307202,Contra Costa
+Census Tract 3072.04; Contra Costa County; California,591000,107891,06,013,307204,Contra Costa
+Census Tract 3072.05; Contra Costa County; California,565600,71925,06,013,307205,Contra Costa
+Census Tract 3080.01; Contra Costa County; California,570200,80539,06,013,308001,Contra Costa
+Census Tract 3080.02; Contra Costa County; California,726400,119896,06,013,308002,Contra Costa
+Census Tract 3090; Contra Costa County; California,608400,86818,06,013,309000,Contra Costa
+Census Tract 3100; Contra Costa County; California,470000,77198,06,013,310000,Contra Costa
+Census Tract 3110; Contra Costa County; California,463800,78989,06,013,311000,Contra Costa
+Census Tract 3120; Contra Costa County; California,520000,71375,06,013,312000,Contra Costa
+Census Tract 3131.02; Contra Costa County; California,576400,86165,06,013,313102,Contra Costa
+Census Tract 3131.04; Contra Costa County; California,624000,60625,06,013,313104,Contra Costa
+Census Tract 3131.05; Contra Costa County; California,497200,79738,06,013,313105,Contra Costa
+Census Tract 3131.06; Contra Costa County; California,693300,142033,06,013,313106,Contra Costa
+Census Tract 3131.07; Contra Costa County; California,638900,152393,06,013,313107,Contra Costa
+Census Tract 3132.03; Contra Costa County; California,609400,127847,06,013,313203,Contra Costa
+Census Tract 3132.04; Contra Costa County; California,661600,91600,06,013,313204,Contra Costa
+Census Tract 3132.05; Contra Costa County; California,592400,114224,06,013,313205,Contra Costa
+Census Tract 3132.06; Contra Costa County; California,487700,78115,06,013,313206,Contra Costa
+Census Tract 3141.02; Contra Costa County; California,499800,97429,06,013,314102,Contra Costa
+Census Tract 3141.03; Contra Costa County; California,596800,81455,06,013,314103,Contra Costa
+Census Tract 3141.05; Contra Costa County; California,413400,53621,06,013,314105,Contra Costa
+Census Tract 3141.06; Contra Costa County; California,-666666666,74923,06,013,314106,Contra Costa
+Census Tract 3142; Contra Costa County; California,530200,87098,06,013,314200,Contra Costa
+Census Tract 3150; Contra Costa County; California,616800,138875,06,013,315000,Contra Costa
+Census Tract 3160; Contra Costa County; California,-666666666,58214,06,013,316000,Contra Costa
+Census Tract 3170; Contra Costa County; California,689500,86365,06,013,317000,Contra Costa
+Census Tract 3180; Contra Costa County; California,813700,101947,06,013,318000,Contra Costa
+Census Tract 3190.01; Contra Costa County; California,816300,146071,06,013,319001,Contra Costa
+Census Tract 3190.02; Contra Costa County; California,647600,112543,06,013,319002,Contra Costa
+Census Tract 3200.01; Contra Costa County; California,641400,98602,06,013,320001,Contra Costa
+Census Tract 3200.03; Contra Costa County; California,909400,171343,06,013,320003,Contra Costa
+Census Tract 3200.04; Contra Costa County; California,777800,125752,06,013,320004,Contra Costa
+Census Tract 3211.01; Contra Costa County; California,852200,152063,06,013,321101,Contra Costa
+Census Tract 3211.02; Contra Costa County; California,1006400,153048,06,013,321102,Contra Costa
+Census Tract 3211.03; Contra Costa County; California,1025600,158750,06,013,321103,Contra Costa
+Census Tract 3212; Contra Costa County; California,789600,105694,06,013,321200,Contra Costa
+Census Tract 3220; Contra Costa County; California,1087600,155431,06,013,322000,Contra Costa
+Census Tract 3230; Contra Costa County; California,1040600,153843,06,013,323000,Contra Costa
+Census Tract 3240.02; Contra Costa County; California,831700,102007,06,013,324002,Contra Costa
+Census Tract 3240.03; Contra Costa County; California,613400,93828,06,013,324003,Contra Costa
+Census Tract 3240.04; Contra Costa County; California,887700,105288,06,013,324004,Contra Costa
+Census Tract 3250; Contra Costa County; California,1185100,149773,06,013,325000,Contra Costa
+Census Tract 3260; Contra Costa County; California,1174400,175855,06,013,326000,Contra Costa
+Census Tract 3270.01; Contra Costa County; California,221800,102675,06,013,327001,Contra Costa
+Census Tract 3270.02; Contra Costa County; California,555100,98151,06,013,327002,Contra Costa
+Census Tract 3280; Contra Costa County; California,310800,53737,06,013,328000,Contra Costa
+Census Tract 3290; Contra Costa County; California,716000,104844,06,013,329000,Contra Costa
+Census Tract 3300; Contra Costa County; California,693100,118906,06,013,330000,Contra Costa
+Census Tract 3310; Contra Costa County; California,797600,89796,06,013,331000,Contra Costa
+Census Tract 3320; Contra Costa County; California,821600,137432,06,013,332000,Contra Costa
+Census Tract 3331.01; Contra Costa County; California,886400,124713,06,013,333101,Contra Costa
+Census Tract 3331.02; Contra Costa County; California,786500,122982,06,013,333102,Contra Costa
+Census Tract 3332; Contra Costa County; California,843600,123964,06,013,333200,Contra Costa
+Census Tract 3340.01; Contra Costa County; California,825900,120208,06,013,334001,Contra Costa
+Census Tract 3340.06; Contra Costa County; California,956400,167167,06,013,334006,Contra Costa
+Census Tract 3340.07; Contra Costa County; California,625000,103401,06,013,334007,Contra Costa
+Census Tract 3340.08; Contra Costa County; California,578500,119539,06,013,334008,Contra Costa
+Census Tract 3342; Contra Costa County; California,1806400,189153,06,013,334200,Contra Costa
+Census Tract 3350; Contra Costa County; California,823100,175208,06,013,335000,Contra Costa
+Census Tract 3361.01; Contra Costa County; California,500000,81842,06,013,336101,Contra Costa
+Census Tract 3361.03; Contra Costa County; California,423200,70221,06,013,336103,Contra Costa
+Census Tract 3361.04; Contra Costa County; California,397300,68182,06,013,336104,Contra Costa
+Census Tract 3362.01; Contra Costa County; California,605600,90375,06,013,336201,Contra Costa
+Census Tract 3362.02; Contra Costa County; California,594700,82955,06,013,336202,Contra Costa
+Census Tract 3371; Contra Costa County; California,1072000,144674,06,013,337100,Contra Costa
+Census Tract 3372.01; Contra Costa County; California,730500,61658,06,013,337201,Contra Costa
+Census Tract 3372.02; Contra Costa County; California,516800,104194,06,013,337202,Contra Costa
+Census Tract 3373; Contra Costa County; California,1158800,146784,06,013,337300,Contra Costa
+Census Tract 3381.01; Contra Costa County; California,545600,73873,06,013,338101,Contra Costa
+Census Tract 3381.02; Contra Costa County; California,1005900,185556,06,013,338102,Contra Costa
+Census Tract 3382.01; Contra Costa County; California,1155200,213929,06,013,338201,Contra Costa
+Census Tract 3382.03; Contra Costa County; California,740400,144474,06,013,338203,Contra Costa
+Census Tract 3382.04; Contra Costa County; California,890500,164107,06,013,338204,Contra Costa
+Census Tract 3383.01; Contra Costa County; California,1490000,218191,06,013,338301,Contra Costa
+Census Tract 3383.02; Contra Costa County; California,1593100,207105,06,013,338302,Contra Costa
+Census Tract 3390.01; Contra Costa County; California,731000,96472,06,013,339001,Contra Costa
+Census Tract 3390.03; Contra Costa County; California,746600,115579,06,013,339003,Contra Costa
+Census Tract 3390.04; Contra Costa County; California,725000,129637,06,013,339004,Contra Costa
+Census Tract 3400.01; Contra Costa County; California,1124100,142723,06,013,340001,Contra Costa
+Census Tract 3400.03; Contra Costa County; California,1184100,164063,06,013,340003,Contra Costa
+Census Tract 3400.04; Contra Costa County; California,1441300,171218,06,013,340004,Contra Costa
+Census Tract 3410; Contra Costa County; California,1525500,157959,06,013,341000,Contra Costa
+Census Tract 3430.01; Contra Costa County; California,1288600,173643,06,013,343001,Contra Costa
+Census Tract 3430.02; Contra Costa County; California,1272100,163771,06,013,343002,Contra Costa
+Census Tract 3430.03; Contra Costa County; California,1767800,180500,06,013,343003,Contra Costa
+Census Tract 3451.01; Contra Costa County; California,1221700,182332,06,013,345101,Contra Costa
+Census Tract 3451.02; Contra Costa County; California,1226900,189375,06,013,345102,Contra Costa
+Census Tract 3451.03; Contra Costa County; California,1420000,211518,06,013,345103,Contra Costa
+Census Tract 3451.05; Contra Costa County; California,1471800,212819,06,013,345105,Contra Costa
+Census Tract 3451.11; Contra Costa County; California,1581800,145446,06,013,345111,Contra Costa
+Census Tract 3451.12; Contra Costa County; California,1961800,216774,06,013,345112,Contra Costa
+Census Tract 3451.13; Contra Costa County; California,1501400,225625,06,013,345113,Contra Costa
+Census Tract 3451.14; Contra Costa County; California,1575400,204924,06,013,345114,Contra Costa
+Census Tract 3451.15; Contra Costa County; California,1643900,226595,06,013,345115,Contra Costa
+Census Tract 3451.16; Contra Costa County; California,1393900,236406,06,013,345116,Contra Costa
+Census Tract 3451.17; Contra Costa County; California,1302800,209013,06,013,345117,Contra Costa
+Census Tract 3451.18; Contra Costa County; California,1340000,157738,06,013,345118,Contra Costa
+Census Tract 3452.03; Contra Costa County; California,2000001,203304,06,013,345203,Contra Costa
+Census Tract 3452.04; Contra Costa County; California,2000001,250001,06,013,345204,Contra Costa
+Census Tract 3452.05; Contra Costa County; California,1207600,176727,06,013,345205,Contra Costa
+Census Tract 3452.06; Contra Costa County; California,1365300,175259,06,013,345206,Contra Costa
+Census Tract 3461.01; Contra Costa County; California,1592700,250001,06,013,346101,Contra Costa
+Census Tract 3461.02; Contra Costa County; California,2000001,250001,06,013,346102,Contra Costa
+Census Tract 3462.03; Contra Costa County; California,1660500,203750,06,013,346203,Contra Costa
+Census Tract 3462.04; Contra Costa County; California,1868900,250001,06,013,346204,Contra Costa
+Census Tract 3462.05; Contra Costa County; California,2000001,233333,06,013,346205,Contra Costa
+Census Tract 3462.06; Contra Costa County; California,2000001,250001,06,013,346206,Contra Costa
+Census Tract 3470; Contra Costa County; California,2000001,250001,06,013,347000,Contra Costa
+Census Tract 3480; Contra Costa County; California,2000001,250001,06,013,348000,Contra Costa
+Census Tract 3490; Contra Costa County; California,1826300,150719,06,013,349000,Contra Costa
+Census Tract 3500; Contra Costa County; California,1620600,192961,06,013,350000,Contra Costa
+Census Tract 3511.01; Contra Costa County; California,779100,81921,06,013,351101,Contra Costa
+Census Tract 3511.03; Contra Costa County; California,849700,97417,06,013,351103,Contra Costa
+Census Tract 3511.04; Contra Costa County; California,556000,66500,06,013,351104,Contra Costa
+Census Tract 3511.05; Contra Costa County; California,481700,69375,06,013,351105,Contra Costa
+Census Tract 3512; Contra Costa County; California,2000001,250001,06,013,351200,Contra Costa
+Census Tract 3521.01; Contra Costa County; California,1881500,223281,06,013,352101,Contra Costa
+Census Tract 3521.02; Contra Costa County; California,1754900,250001,06,013,352102,Contra Costa
+Census Tract 3522.01; Contra Costa County; California,1636900,182760,06,013,352201,Contra Costa
+Census Tract 3522.02; Contra Costa County; California,1234100,196250,06,013,352202,Contra Costa
+Census Tract 3530.01; Contra Costa County; California,1777600,250001,06,013,353001,Contra Costa
+Census Tract 3530.02; Contra Costa County; California,1875000,250001,06,013,353002,Contra Costa
+Census Tract 3540.01; Contra Costa County; California,1560400,231108,06,013,354001,Contra Costa
+Census Tract 3540.02; Contra Costa County; California,2000001,250001,06,013,354002,Contra Costa
+Census Tract 3551.07; Contra Costa County; California,650000,151845,06,013,355107,Contra Costa
+Census Tract 3551.09; Contra Costa County; California,683800,120842,06,013,355109,Contra Costa
+Census Tract 3551.10; Contra Costa County; California,639200,138269,06,013,355110,Contra Costa
+Census Tract 3551.11; Contra Costa County; California,662300,99543,06,013,355111,Contra Costa
+Census Tract 3551.12; Contra Costa County; California,2000001,206932,06,013,355112,Contra Costa
+Census Tract 3551.13; Contra Costa County; California,1925100,250001,06,013,355113,Contra Costa
+Census Tract 3551.15; Contra Costa County; California,1413100,150781,06,013,355115,Contra Costa
+Census Tract 3551.18; Contra Costa County; California,738600,113194,06,013,355118,Contra Costa
+Census Tract 3551.19; Contra Costa County; California,835800,166528,06,013,355119,Contra Costa
+Census Tract 3551.20; Contra Costa County; California,661500,102485,06,013,355120,Contra Costa
+Census Tract 3551.21; Contra Costa County; California,1654500,250001,06,013,355121,Contra Costa
+Census Tract 3551.22; Contra Costa County; California,1843500,246979,06,013,355122,Contra Costa
+Census Tract 3551.23; Contra Costa County; California,1840400,250001,06,013,355123,Contra Costa
+Census Tract 3551.24; Contra Costa County; California,1786000,250001,06,013,355124,Contra Costa
+Census Tract 3551.25; Contra Costa County; California,1667200,250001,06,013,355125,Contra Costa
+Census Tract 3551.26; Contra Costa County; California,2000001,250001,06,013,355126,Contra Costa
+Census Tract 3552.01; Contra Costa County; California,743900,173611,06,013,355201,Contra Costa
+Census Tract 3552.02; Contra Costa County; California,868200,136354,06,013,355202,Contra Costa
+Census Tract 3553.02; Contra Costa County; California,1616900,250001,06,013,355302,Contra Costa
+Census Tract 3553.06; Contra Costa County; California,1088500,162019,06,013,355306,Contra Costa
+Census Tract 3553.07; Contra Costa County; California,987400,129617,06,013,355307,Contra Costa
+Census Tract 3553.08; Contra Costa County; California,997600,175391,06,013,355308,Contra Costa
+Census Tract 3553.09; Contra Costa County; California,1163900,190882,06,013,355309,Contra Costa
+Census Tract 3553.10; Contra Costa County; California,785100,100417,06,013,355310,Contra Costa
+Census Tract 3560.01; Contra Costa County; California,699700,115938,06,013,356001,Contra Costa
+Census Tract 3560.02; Contra Costa County; California,884500,121275,06,013,356002,Contra Costa
+Census Tract 3570; Contra Costa County; California,776500,103333,06,013,357000,Contra Costa
+Census Tract 3580; Contra Costa County; California,602700,80255,06,013,358000,Contra Costa
+Census Tract 3591.02; Contra Costa County; California,656500,137647,06,013,359102,Contra Costa
+Census Tract 3591.03; Contra Costa County; California,657300,108413,06,013,359103,Contra Costa
+Census Tract 3591.04; Contra Costa County; California,533600,99796,06,013,359104,Contra Costa
+Census Tract 3591.05; Contra Costa County; California,786500,139565,06,013,359105,Contra Costa
+Census Tract 3592.02; Contra Costa County; California,801900,148021,06,013,359202,Contra Costa
+Census Tract 3592.03; Contra Costa County; California,707600,146435,06,013,359203,Contra Costa
+Census Tract 3592.04; Contra Costa County; California,879200,134800,06,013,359204,Contra Costa
+Census Tract 3601.01; Contra Costa County; California,824500,129607,06,013,360101,Contra Costa
+Census Tract 3601.02; Contra Costa County; California,872700,160305,06,013,360102,Contra Costa
+Census Tract 3602; Contra Costa County; California,765000,117452,06,013,360200,Contra Costa
+Census Tract 3610; Contra Costa County; California,729300,113727,06,013,361000,Contra Costa
+Census Tract 3620; Contra Costa County; California,915100,138333,06,013,362000,Contra Costa
+Census Tract 3630; Contra Costa County; California,694700,98733,06,013,363000,Contra Costa
+Census Tract 3640.02; Contra Costa County; California,672000,100531,06,013,364002,Contra Costa
+Census Tract 3650.02; Contra Costa County; California,572200,83587,06,013,365002,Contra Costa
+Census Tract 3650.03; Contra Costa County; California,610400,85229,06,013,365003,Contra Costa
+Census Tract 3660.01; Contra Costa County; California,567700,84028,06,013,366001,Contra Costa
+Census Tract 3660.02; Contra Costa County; California,556500,79355,06,013,366002,Contra Costa
+Census Tract 3671; Contra Costa County; California,648900,72005,06,013,367100,Contra Costa
+Census Tract 3672; Contra Costa County; California,602800,95278,06,013,367200,Contra Costa
+Census Tract 3680.01; Contra Costa County; California,567500,102666,06,013,368001,Contra Costa
+Census Tract 3680.02; Contra Costa County; California,489500,67266,06,013,368002,Contra Costa
+Census Tract 3690.01; Contra Costa County; California,517900,76969,06,013,369001,Contra Costa
+Census Tract 3690.02; Contra Costa County; California,794600,69640,06,013,369002,Contra Costa
+Census Tract 3700; Contra Costa County; California,912200,158438,06,013,370000,Contra Costa
+Census Tract 3710; Contra Costa County; California,632700,100491,06,013,371000,Contra Costa
+Census Tract 3720; Contra Costa County; California,635200,98059,06,013,372000,Contra Costa
+Census Tract 3730; Contra Costa County; California,576700,99808,06,013,373000,Contra Costa
+Census Tract 3740; Contra Costa County; California,631700,93750,06,013,374000,Contra Costa
+Census Tract 3750; Contra Costa County; California,622500,77667,06,013,375000,Contra Costa
+Census Tract 3760; Contra Costa County; California,465100,73730,06,013,376000,Contra Costa
+Census Tract 3770; Contra Costa County; California,525600,49837,06,013,377000,Contra Costa
+Census Tract 3780; Contra Costa County; California,1015800,137043,06,013,378000,Contra Costa
+Census Tract 3790; Contra Costa County; California,499100,68963,06,013,379000,Contra Costa
+Census Tract 3800.01; Contra Costa County; California,613800,143491,06,013,380001,Contra Costa
+Census Tract 3800.02; Contra Costa County; California,636100,82632,06,013,380002,Contra Costa
+Census Tract 3810; Contra Costa County; California,569100,87603,06,013,381000,Contra Costa
+Census Tract 3820; Contra Costa County; California,652100,61862,06,013,382000,Contra Costa
+Census Tract 3830; Contra Costa County; California,915100,133804,06,013,383000,Contra Costa
+Census Tract 3840; Contra Costa County; California,1092000,179770,06,013,384000,Contra Costa
+Census Tract 3851; Contra Costa County; California,1310100,152635,06,013,385100,Contra Costa
+Census Tract 3852; Contra Costa County; California,1185600,160893,06,013,385200,Contra Costa
+Census Tract 3860; Contra Costa County; California,897300,83162,06,013,386000,Contra Costa
+Census Tract 3870; Contra Costa County; California,970400,126250,06,013,387000,Contra Costa
+Census Tract 3880; Contra Costa County; California,944100,115313,06,013,388000,Contra Costa
+Census Tract 3891; Contra Costa County; California,1046400,85045,06,013,389100,Contra Costa
+Census Tract 3892; Contra Costa County; California,921100,89519,06,013,389200,Contra Costa
+Census Tract 3901; Contra Costa County; California,1228000,187750,06,013,390100,Contra Costa
+Census Tract 3902; Contra Costa County; California,1203500,192667,06,013,390200,Contra Costa
+Census Tract 3910; Contra Costa County; California,1518500,195250,06,013,391000,Contra Costa
+Census Tract 3920; Contra Costa County; California,1550900,250001,06,013,392000,Contra Costa
+Census Tract 3922.01; Contra Costa County; California,739600,118412,06,013,392201,Contra Costa
+Census Tract 3922.02; Contra Costa County; California,564900,116765,06,013,392202,Contra Costa
+Census Tract 3923; Contra Costa County; California,985400,172000,06,013,392300,Contra Costa
+Census Tract 9800; Contra Costa County; California,-666666666,-666666666,06,013,980000,Contra Costa
+Census Tract 9900; Contra Costa County; California,-666666666,-666666666,06,013,990000,Contra Costa
+Census Tract 1011; Marin County; California,1535500,208958,06,041,101100,Marin
+Census Tract 1012; Marin County; California,1097900,114646,06,041,101200,Marin
+Census Tract 1021; Marin County; California,1084400,127500,06,041,102100,Marin
+Census Tract 1022.02; Marin County; California,1103600,104432,06,041,102202,Marin
+Census Tract 1022.03; Marin County; California,947700,83629,06,041,102203,Marin
+Census Tract 1031; Marin County; California,1258000,179097,06,041,103100,Marin
+Census Tract 1032; Marin County; California,905200,93173,06,041,103200,Marin
+Census Tract 1041.02; Marin County; California,702700,92616,06,041,104102,Marin
+Census Tract 1041.03; Marin County; California,1090000,166042,06,041,104103,Marin
+Census Tract 1041.04; Marin County; California,1182100,156681,06,041,104104,Marin
+Census Tract 1042; Marin County; California,1048700,112134,06,041,104200,Marin
+Census Tract 1043; Marin County; California,1512200,167039,06,041,104300,Marin
+Census Tract 1050.01; Marin County; California,470700,98375,06,041,105001,Marin
+Census Tract 1050.02; Marin County; California,1241400,136153,06,041,105002,Marin
+Census Tract 1060.01; Marin County; California,611900,125667,06,041,106001,Marin
+Census Tract 1060.02; Marin County; California,993900,129561,06,041,106002,Marin
+Census Tract 1070; Marin County; California,1445600,200761,06,041,107000,Marin
+Census Tract 1081; Marin County; California,1415500,174444,06,041,108100,Marin
+Census Tract 1082.01; Marin County; California,1058100,78889,06,041,108201,Marin
+Census Tract 1082.02; Marin County; California,1331400,108056,06,041,108202,Marin
+Census Tract 1090.01; Marin County; California,1241200,151023,06,041,109001,Marin
+Census Tract 1090.02; Marin County; California,1575600,155718,06,041,109002,Marin
+Census Tract 1101; Marin County; California,1555300,104066,06,041,110100,Marin
+Census Tract 1102; Marin County; California,1841700,204931,06,041,110200,Marin
+Census Tract 1110.01; Marin County; California,1151800,85972,06,041,111001,Marin
+Census Tract 1110.02; Marin County; California,1368400,93756,06,041,111002,Marin
+Census Tract 1121; Marin County; California,1233000,99450,06,041,112100,Marin
+Census Tract 1122.02; Marin County; California,918600,110515,06,041,112202,Marin
+Census Tract 1122.03; Marin County; California,595200,68893,06,041,112203,Marin
+Census Tract 1122.04; Marin County; California,2000001,90811,06,041,112204,Marin
+Census Tract 1130; Marin County; California,1009000,147062,06,041,113000,Marin
+Census Tract 1141; Marin County; California,1191200,164706,06,041,114100,Marin
+Census Tract 1142; Marin County; California,1126300,133750,06,041,114200,Marin
+Census Tract 1150; Marin County; California,1716200,198036,06,041,115000,Marin
+Census Tract 1160; Marin County; California,1604000,182381,06,041,116000,Marin
+Census Tract 1170; Marin County; California,1591000,154458,06,041,117000,Marin
+Census Tract 1181; Marin County; California,2000001,250001,06,041,118100,Marin
+Census Tract 1191; Marin County; California,2000001,244702,06,041,119100,Marin
+Census Tract 1192.01; Marin County; California,1025700,92381,06,041,119201,Marin
+Census Tract 1192.02; Marin County; California,2000001,250001,06,041,119202,Marin
+Census Tract 1200.01; Marin County; California,2000001,152167,06,041,120001,Marin
+Census Tract 1200.02; Marin County; California,2000001,235313,06,041,120002,Marin
+Census Tract 1211; Marin County; California,1749200,215798,06,041,121100,Marin
+Census Tract 1212; Marin County; California,1642400,216731,06,041,121200,Marin
+Census Tract 1220; Marin County; California,-666666666,-666666666,06,041,122000,Marin
+Census Tract 1230; Marin County; California,2000001,250001,06,041,123000,Marin
+Census Tract 1241; Marin County; California,2000001,245986,06,041,124100,Marin
+Census Tract 1242; Marin County; California,2000001,235161,06,041,124200,Marin
+Census Tract 1250; Marin County; California,2000001,148646,06,041,125000,Marin
+Census Tract 1261; Marin County; California,2000001,227566,06,041,126100,Marin
+Census Tract 1262; Marin County; California,1461500,147089,06,041,126200,Marin
+Census Tract 1270; Marin County; California,2000001,200978,06,041,127000,Marin
+Census Tract 1281; Marin County; California,1808100,229813,06,041,128100,Marin
+Census Tract 1282; Marin County; California,1903800,250001,06,041,128200,Marin
+Census Tract 1290; Marin County; California,1208700,58901,06,041,129000,Marin
+Census Tract 1302.01; Marin County; California,2000001,205259,06,041,130201,Marin
+Census Tract 1302.03; Marin County; California,747700,182658,06,041,130203,Marin
+Census Tract 1302.04; Marin County; California,1414400,167330,06,041,130204,Marin
+Census Tract 1311; Marin County; California,1770800,185104,06,041,131100,Marin
+Census Tract 1321; Marin County; California,2000001,101736,06,041,132100,Marin
+Census Tract 1322; Marin County; California,1791700,81602,06,041,132200,Marin
+Census Tract 1330; Marin County; California,1602900,114167,06,041,133000,Marin
+Census Tract 9901; Marin County; California,-666666666,-666666666,06,041,990100,Marin
+Census Tract 2002.01; Napa County; California,956600,87927,06,055,200201,Napa
+Census Tract 2002.02; Napa County; California,893900,80278,06,055,200202,Napa
+Census Tract 2002.03; Napa County; California,802500,76625,06,055,200203,Napa
+Census Tract 2003.01; Napa County; California,785900,101114,06,055,200301,Napa
+Census Tract 2003.02; Napa County; California,840600,130341,06,055,200302,Napa
+Census Tract 2004; Napa County; California,1110300,129844,06,055,200400,Napa
+Census Tract 2005.01; Napa County; California,637800,97663,06,055,200501,Napa
+Census Tract 2005.03; Napa County; California,963800,119833,06,055,200503,Napa
+Census Tract 2005.04; Napa County; California,711500,82193,06,055,200504,Napa
+Census Tract 2005.05; Napa County; California,867000,88566,06,055,200505,Napa
+Census Tract 2006.01; Napa County; California,800100,125625,06,055,200601,Napa
+Census Tract 2006.02; Napa County; California,897700,121691,06,055,200602,Napa
+Census Tract 2007.03; Napa County; California,1069300,151250,06,055,200703,Napa
+Census Tract 2007.04; Napa County; California,723000,76500,06,055,200704,Napa
+Census Tract 2007.05; Napa County; California,989800,103191,06,055,200705,Napa
+Census Tract 2007.06; Napa County; California,915200,170556,06,055,200706,Napa
+Census Tract 2007.07; Napa County; California,884400,112174,06,055,200707,Napa
+Census Tract 2008.02; Napa County; California,867200,113654,06,055,200802,Napa
+Census Tract 2008.03; Napa County; California,1034800,144500,06,055,200803,Napa
+Census Tract 2008.04; Napa County; California,687100,100093,06,055,200804,Napa
+Census Tract 2009; Napa County; California,-666666666,-666666666,06,055,200900,Napa
+Census Tract 2010.03; Napa County; California,931600,143646,06,055,201003,Napa
+Census Tract 2010.04; Napa County; California,540500,100859,06,055,201004,Napa
+Census Tract 2010.05; Napa County; California,813700,103056,06,055,201005,Napa
+Census Tract 2010.06; Napa County; California,670300,150417,06,055,201006,Napa
+Census Tract 2010.07; Napa County; California,663100,140547,06,055,201007,Napa
+Census Tract 2011.01; Napa County; California,1015000,140667,06,055,201101,Napa
+Census Tract 2011.02; Napa County; California,1216100,116696,06,055,201102,Napa
+Census Tract 2012; Napa County; California,593800,77500,06,055,201200,Napa
+Census Tract 2013; Napa County; California,802200,80342,06,055,201300,Napa
+Census Tract 2014.01; Napa County; California,1520600,172694,06,055,201401,Napa
+Census Tract 2014.02; Napa County; California,1901500,188207,06,055,201402,Napa
+Census Tract 2014.03; Napa County; California,2000001,144063,06,055,201403,Napa
+Census Tract 2015; Napa County; California,2000001,121681,06,055,201500,Napa
+Census Tract 2016.01; Napa County; California,1236700,103214,06,055,201601,Napa
+Census Tract 2016.02; Napa County; California,1875000,171023,06,055,201602,Napa
+Census Tract 2017; Napa County; California,930600,128859,06,055,201700,Napa
+Census Tract 2018; Napa County; California,451000,104375,06,055,201800,Napa
+Census Tract 2019; Napa County; California,1250000,134375,06,055,201900,Napa
+Census Tract 2020; Napa County; California,-666666666,85446,06,055,202000,Napa
+Census Tract 101.01; San Francisco County; California,1531300,89022,06,075,010101,San Francisco
+Census Tract 101.02; San Francisco County; California,1300000,102826,06,075,010102,San Francisco
+Census Tract 102.01; San Francisco County; California,1927600,156017,06,075,010201,San Francisco
+Census Tract 102.02; San Francisco County; California,1417300,176958,06,075,010202,San Francisco
+Census Tract 103; San Francisco County; California,1202500,158144,06,075,010300,San Francisco
+Census Tract 104.01; San Francisco County; California,2000001,181705,06,075,010401,San Francisco
+Census Tract 104.02; San Francisco County; California,1341500,203354,06,075,010402,San Francisco
+Census Tract 105; San Francisco County; California,1215300,179896,06,075,010500,San Francisco
+Census Tract 106; San Francisco County; California,1560200,75938,06,075,010600,San Francisco
+Census Tract 107.01; San Francisco County; California,1120400,24854,06,075,010701,San Francisco
+Census Tract 107.02; San Francisco County; California,1716900,84904,06,075,010702,San Francisco
+Census Tract 108; San Francisco County; California,996600,123750,06,075,010800,San Francisco
+Census Tract 109.01; San Francisco County; California,2000001,183468,06,075,010901,San Francisco
+Census Tract 109.02; San Francisco County; California,1319100,155234,06,075,010902,San Francisco
+Census Tract 110.01; San Francisco County; California,1115800,129423,06,075,011001,San Francisco
+Census Tract 110.02; San Francisco County; California,1177400,157980,06,075,011002,San Francisco
+Census Tract 111.01; San Francisco County; California,985200,93056,06,075,011101,San Francisco
+Census Tract 111.02; San Francisco County; California,975000,104966,06,075,011102,San Francisco
+Census Tract 112; San Francisco County; California,2000001,121855,06,075,011200,San Francisco
+Census Tract 113; San Francisco County; California,1420500,32623,06,075,011300,San Francisco
+Census Tract 117; San Francisco County; California,1182500,51464,06,075,011700,San Francisco
+Census Tract 118; San Francisco County; California,-666666666,43487,06,075,011800,San Francisco
+Census Tract 119.01; San Francisco County; California,889900,96518,06,075,011901,San Francisco
+Census Tract 119.02; San Francisco County; California,778600,75625,06,075,011902,San Francisco
+Census Tract 120.01; San Francisco County; California,1586800,80300,06,075,012001,San Francisco
+Census Tract 120.02; San Francisco County; California,1888200,72549,06,075,012002,San Francisco
+Census Tract 121; San Francisco County; California,693500,108000,06,075,012100,San Francisco
+Census Tract 122.02; San Francisco County; California,1849700,57897,06,075,012202,San Francisco
+Census Tract 122.03; San Francisco County; California,-666666666,23440,06,075,012203,San Francisco
+Census Tract 122.04; San Francisco County; California,383800,64707,06,075,012204,San Francisco
+Census Tract 123.01; San Francisco County; California,-666666666,23385,06,075,012301,San Francisco
+Census Tract 123.02; San Francisco County; California,-666666666,44954,06,075,012302,San Francisco
+Census Tract 124.03; San Francisco County; California,-666666666,-666666666,06,075,012403,San Francisco
+Census Tract 124.04; San Francisco County; California,-666666666,-666666666,06,075,012404,San Francisco
+Census Tract 124.05; San Francisco County; California,-666666666,113665,06,075,012405,San Francisco
+Census Tract 124.06; San Francisco County; California,452100,-666666666,06,075,012406,San Francisco
+Census Tract 125.02; San Francisco County; California,-666666666,18217,06,075,012502,San Francisco
+Census Tract 125.03; San Francisco County; California,-666666666,50696,06,075,012503,San Francisco
+Census Tract 125.04; San Francisco County; California,-666666666,19333,06,075,012504,San Francisco
+Census Tract 126.01; San Francisco County; California,2000001,171058,06,075,012601,San Francisco
+Census Tract 126.02; San Francisco County; California,1945300,244000,06,075,012602,San Francisco
+Census Tract 127; San Francisco County; California,2000001,234886,06,075,012700,San Francisco
+Census Tract 128.01; San Francisco County; California,2000001,215568,06,075,012801,San Francisco
+Census Tract 128.02; San Francisco County; California,2000001,250001,06,075,012802,San Francisco
+Census Tract 129.01; San Francisco County; California,1641100,219125,06,075,012901,San Francisco
+Census Tract 129.02; San Francisco County; California,1976600,189444,06,075,012902,San Francisco
+Census Tract 130.01; San Francisco County; California,2000001,154659,06,075,013001,San Francisco
+Census Tract 130.02; San Francisco County; California,2000001,244215,06,075,013002,San Francisco
+Census Tract 131.01; San Francisco County; California,1301600,197014,06,075,013101,San Francisco
+Census Tract 131.02; San Francisco County; California,2000001,250001,06,075,013102,San Francisco
+Census Tract 132; San Francisco County; California,2000001,164375,06,075,013200,San Francisco
+Census Tract 133; San Francisco County; California,2000001,176250,06,075,013300,San Francisco
+Census Tract 134.01; San Francisco County; California,2000001,212593,06,075,013401,San Francisco
+Census Tract 134.02; San Francisco County; California,2000001,175201,06,075,013402,San Francisco
+Census Tract 135; San Francisco County; California,2000001,179194,06,075,013500,San Francisco
+Census Tract 151; San Francisco County; California,973400,159921,06,075,015100,San Francisco
+Census Tract 152.01; San Francisco County; California,1541700,91420,06,075,015201,San Francisco
+Census Tract 152.02; San Francisco County; California,1688700,156713,06,075,015202,San Francisco
+Census Tract 153; San Francisco County; California,1421500,214688,06,075,015300,San Francisco
+Census Tract 154.01; San Francisco County; California,1236600,165833,06,075,015401,San Francisco
+Census Tract 154.02; San Francisco County; California,2000001,171960,06,075,015402,San Francisco
+Census Tract 155; San Francisco County; California,1351900,95841,06,075,015500,San Francisco
+Census Tract 156; San Francisco County; California,1127400,92963,06,075,015600,San Francisco
+Census Tract 157.01; San Francisco County; California,2000001,182353,06,075,015701,San Francisco
+Census Tract 157.02; San Francisco County; California,1416700,216071,06,075,015702,San Francisco
+Census Tract 158.01; San Francisco County; California,1170000,121563,06,075,015801,San Francisco
+Census Tract 158.02; San Francisco County; California,1517900,152917,06,075,015802,San Francisco
+Census Tract 159; San Francisco County; California,915500,83866,06,075,015900,San Francisco
+Census Tract 160; San Francisco County; California,752400,131771,06,075,016000,San Francisco
+Census Tract 161.01; San Francisco County; California,735100,31690,06,075,016101,San Francisco
+Census Tract 161.02; San Francisco County; California,-666666666,34575,06,075,016102,San Francisco
+Census Tract 162; San Francisco County; California,-666666666,102035,06,075,016200,San Francisco
+Census Tract 163; San Francisco County; California,1161800,135658,06,075,016300,San Francisco
+Census Tract 164; San Francisco County; California,954400,161612,06,075,016400,San Francisco
+Census Tract 165; San Francisco County; California,1537400,153096,06,075,016500,San Francisco
+Census Tract 166.01; San Francisco County; California,1283700,134211,06,075,016601,San Francisco
+Census Tract 166.02; San Francisco County; California,1905000,223877,06,075,016602,San Francisco
+Census Tract 167; San Francisco County; California,1822100,239839,06,075,016700,San Francisco
+Census Tract 168.01; San Francisco County; California,1169400,123147,06,075,016801,San Francisco
+Census Tract 168.02; San Francisco County; California,1322000,135588,06,075,016802,San Francisco
+Census Tract 169; San Francisco County; California,1742500,201827,06,075,016900,San Francisco
+Census Tract 170; San Francisco County; California,1821400,229013,06,075,017000,San Francisco
+Census Tract 171.01; San Francisco County; California,2000001,201944,06,075,017101,San Francisco
+Census Tract 171.02; San Francisco County; California,1614800,173594,06,075,017102,San Francisco
+Census Tract 176.02; San Francisco County; California,864100,-666666666,06,075,017602,San Francisco
+Census Tract 176.03; San Francisco County; California,677000,124291,06,075,017603,San Francisco
+Census Tract 176.04; San Francisco County; California,-666666666,101761,06,075,017604,San Francisco
+Census Tract 177; San Francisco County; California,1206100,124679,06,075,017700,San Francisco
+Census Tract 178.01; San Francisco County; California,919600,28408,06,075,017801,San Francisco
+Census Tract 178.03; San Francisco County; California,1046200,85909,06,075,017803,San Francisco
+Census Tract 178.04; San Francisco County; California,961900,134264,06,075,017804,San Francisco
+Census Tract 179.03; San Francisco County; California,-666666666,93269,06,075,017903,San Francisco
+Census Tract 180; San Francisco County; California,1085600,212439,06,075,018000,San Francisco
+Census Tract 201.01; San Francisco County; California,766800,135759,06,075,020101,San Francisco
+Census Tract 201.02; San Francisco County; California,1098000,100761,06,075,020102,San Francisco
+Census Tract 202.01; San Francisco County; California,1510200,94265,06,075,020201,San Francisco
+Census Tract 202.02; San Francisco County; California,1325900,166985,06,075,020202,San Francisco
+Census Tract 203; San Francisco County; California,1248400,182547,06,075,020300,San Francisco
+Census Tract 204.01; San Francisco County; California,1662600,196667,06,075,020401,San Francisco
+Census Tract 204.02; San Francisco County; California,1215200,152097,06,075,020402,San Francisco
+Census Tract 205; San Francisco County; California,1934100,250001,06,075,020500,San Francisco
+Census Tract 206.01; San Francisco County; California,1701800,235568,06,075,020601,San Francisco
+Census Tract 206.02; San Francisco County; California,1584800,207958,06,075,020602,San Francisco
+Census Tract 207.01; San Francisco County; California,1581300,223707,06,075,020701,San Francisco
+Census Tract 207.02; San Francisco County; California,1697200,160179,06,075,020702,San Francisco
+Census Tract 208.01; San Francisco County; California,1125000,133953,06,075,020801,San Francisco
+Census Tract 208.02; San Francisco County; California,-666666666,119667,06,075,020802,San Francisco
+Census Tract 209; San Francisco County; California,1296100,96250,06,075,020900,San Francisco
+Census Tract 210; San Francisco County; California,1622000,178558,06,075,021000,San Francisco
+Census Tract 211; San Francisco County; California,2000001,250001,06,075,021100,San Francisco
+Census Tract 212; San Francisco County; California,2000001,201786,06,075,021200,San Francisco
+Census Tract 213; San Francisco County; California,1984100,208641,06,075,021300,San Francisco
+Census Tract 214; San Francisco County; California,1719100,213462,06,075,021400,San Francisco
+Census Tract 215; San Francisco County; California,1952200,178488,06,075,021500,San Francisco
+Census Tract 216; San Francisco County; California,2000001,237083,06,075,021600,San Francisco
+Census Tract 217; San Francisco County; California,1632700,133300,06,075,021700,San Francisco
+Census Tract 218; San Francisco County; California,1865200,250001,06,075,021800,San Francisco
+Census Tract 226; San Francisco County; California,1350000,232036,06,075,022600,San Francisco
+Census Tract 227.02; San Francisco County; California,1730100,250001,06,075,022702,San Francisco
+Census Tract 227.04; San Francisco County; California,1675800,250001,06,075,022704,San Francisco
+Census Tract 228.01; San Francisco County; California,1311900,160417,06,075,022801,San Francisco
+Census Tract 228.02; San Francisco County; California,1166200,107083,06,075,022802,San Francisco
+Census Tract 228.03; San Francisco County; California,1696600,164665,06,075,022803,San Francisco
+Census Tract 229.01; San Francisco County; California,920500,101617,06,075,022901,San Francisco
+Census Tract 229.02; San Francisco County; California,1319400,205583,06,075,022902,San Francisco
+Census Tract 229.03; San Francisco County; California,1260400,189875,06,075,022903,San Francisco
+Census Tract 230.01; San Francisco County; California,1115700,129866,06,075,023001,San Francisco
+Census Tract 230.03; San Francisco County; California,1082500,102137,06,075,023003,San Francisco
+Census Tract 231.02; San Francisco County; California,1122400,43882,06,075,023102,San Francisco
+Census Tract 231.03; San Francisco County; California,-666666666,30486,06,075,023103,San Francisco
+Census Tract 232; San Francisco County; California,1058500,82019,06,075,023200,San Francisco
+Census Tract 233; San Francisco County; California,928800,89531,06,075,023300,San Francisco
+Census Tract 234; San Francisco County; California,986900,62647,06,075,023400,San Francisco
+Census Tract 251; San Francisco County; California,1597200,165759,06,075,025100,San Francisco
+Census Tract 252; San Francisco County; California,1597500,197853,06,075,025200,San Francisco
+Census Tract 253; San Francisco County; California,1523400,181578,06,075,025300,San Francisco
+Census Tract 254.01; San Francisco County; California,1487900,204844,06,075,025401,San Francisco
+Census Tract 254.02; San Francisco County; California,1366700,190625,06,075,025402,San Francisco
+Census Tract 254.03; San Francisco County; California,1550800,147083,06,075,025403,San Francisco
+Census Tract 255.01; San Francisco County; California,1301000,113920,06,075,025501,San Francisco
+Census Tract 255.02; San Francisco County; California,1203000,180341,06,075,025502,San Francisco
+Census Tract 256; San Francisco County; California,1038100,144100,06,075,025600,San Francisco
+Census Tract 257.01; San Francisco County; California,1192100,130538,06,075,025701,San Francisco
+Census Tract 257.02; San Francisco County; California,1113500,125473,06,075,025702,San Francisco
+Census Tract 258; San Francisco County; California,1118100,82188,06,075,025800,San Francisco
+Census Tract 259; San Francisco County; California,1161100,175524,06,075,025900,San Francisco
+Census Tract 260.01; San Francisco County; California,1178700,120650,06,075,026001,San Francisco
+Census Tract 260.02; San Francisco County; California,1151400,127768,06,075,026002,San Francisco
+Census Tract 260.03; San Francisco County; California,1169700,105250,06,075,026003,San Francisco
+Census Tract 260.04; San Francisco County; California,1089300,146136,06,075,026004,San Francisco
+Census Tract 261; San Francisco County; California,1234000,122222,06,075,026100,San Francisco
+Census Tract 262.01; San Francisco County; California,1128300,160417,06,075,026201,San Francisco
+Census Tract 262.02; San Francisco County; California,1142100,148429,06,075,026202,San Francisco
+Census Tract 263.01; San Francisco County; California,1093600,115125,06,075,026301,San Francisco
+Census Tract 263.02; San Francisco County; California,1121300,92031,06,075,026302,San Francisco
+Census Tract 263.03; San Francisco County; California,1159300,96146,06,075,026303,San Francisco
+Census Tract 264.01; San Francisco County; California,984800,82045,06,075,026401,San Francisco
+Census Tract 264.02; San Francisco County; California,967100,151250,06,075,026402,San Francisco
+Census Tract 264.03; San Francisco County; California,1049300,75156,06,075,026403,San Francisco
+Census Tract 264.04; San Francisco County; California,913900,84415,06,075,026404,San Francisco
+Census Tract 301.01; San Francisco County; California,1647800,156156,06,075,030101,San Francisco
+Census Tract 301.02; San Francisco County; California,1854800,208712,06,075,030102,San Francisco
+Census Tract 302.01; San Francisco County; California,1484200,109659,06,075,030201,San Francisco
+Census Tract 302.02; San Francisco County; California,1270800,122697,06,075,030202,San Francisco
+Census Tract 303.01; San Francisco County; California,1740800,199167,06,075,030301,San Francisco
+Census Tract 303.02; San Francisco County; California,1738600,216188,06,075,030302,San Francisco
+Census Tract 304; San Francisco County; California,1839700,137448,06,075,030400,San Francisco
+Census Tract 305; San Francisco County; California,1512200,177361,06,075,030500,San Francisco
+Census Tract 306; San Francisco County; California,2000001,247500,06,075,030600,San Francisco
+Census Tract 307; San Francisco County; California,1669500,185104,06,075,030700,San Francisco
+Census Tract 308; San Francisco County; California,2000001,186667,06,075,030800,San Francisco
+Census Tract 309; San Francisco County; California,2000001,235109,06,075,030900,San Francisco
+Census Tract 310; San Francisco County; California,1623300,206130,06,075,031000,San Francisco
+Census Tract 311; San Francisco County; California,1521100,200545,06,075,031100,San Francisco
+Census Tract 312.01; San Francisco County; California,1115600,120962,06,075,031201,San Francisco
+Census Tract 312.02; San Francisco County; California,1209800,181875,06,075,031202,San Francisco
+Census Tract 313.01; San Francisco County; California,1365500,147938,06,075,031301,San Francisco
+Census Tract 313.02; San Francisco County; California,1068800,138000,06,075,031302,San Francisco
+Census Tract 314.01; San Francisco County; California,1095300,99500,06,075,031401,San Francisco
+Census Tract 314.02; San Francisco County; California,1140900,155568,06,075,031402,San Francisco
+Census Tract 326.01; San Francisco County; California,1460200,154444,06,075,032601,San Francisco
+Census Tract 326.02; San Francisco County; California,1635000,163796,06,075,032602,San Francisco
+Census Tract 327; San Francisco County; California,1547100,128244,06,075,032700,San Francisco
+Census Tract 328.01; San Francisco County; California,1562100,154257,06,075,032801,San Francisco
+Census Tract 328.02; San Francisco County; California,1411300,105195,06,075,032802,San Francisco
+Census Tract 329.01; San Francisco County; California,1532000,176000,06,075,032901,San Francisco
+Census Tract 329.02; San Francisco County; California,1520500,126471,06,075,032902,San Francisco
+Census Tract 330.01; San Francisco County; California,1549300,183021,06,075,033001,San Francisco
+Census Tract 330.02; San Francisco County; California,1524000,181000,06,075,033002,San Francisco
+Census Tract 331; San Francisco County; California,1814000,176806,06,075,033100,San Francisco
+Census Tract 332.01; San Francisco County; California,-666666666,-666666666,06,075,033201,San Francisco
+Census Tract 332.03; San Francisco County; California,1455900,76923,06,075,033203,San Francisco
+Census Tract 332.04; San Francisco County; California,-666666666,58114,06,075,033204,San Francisco
+Census Tract 351.01; San Francisco County; California,1289900,136176,06,075,035101,San Francisco
+Census Tract 351.02; San Francisco County; California,1272700,167279,06,075,035102,San Francisco
+Census Tract 352.01; San Francisco County; California,1367700,136295,06,075,035201,San Francisco
+Census Tract 352.02; San Francisco County; California,1216500,104877,06,075,035202,San Francisco
+Census Tract 353; San Francisco County; California,1355900,161074,06,075,035300,San Francisco
+Census Tract 354; San Francisco County; California,1335600,149794,06,075,035400,San Francisco
+Census Tract 401; San Francisco County; California,1669600,175144,06,075,040100,San Francisco
+Census Tract 402; San Francisco County; California,2000001,187679,06,075,040200,San Francisco
+Census Tract 426.01; San Francisco County; California,2000001,138646,06,075,042601,San Francisco
+Census Tract 426.02; San Francisco County; California,1712500,156726,06,075,042602,San Francisco
+Census Tract 427; San Francisco County; California,1461900,102584,06,075,042700,San Francisco
+Census Tract 428; San Francisco County; California,2000001,250001,06,075,042800,San Francisco
+Census Tract 451; San Francisco County; California,1752400,211111,06,075,045100,San Francisco
+Census Tract 452.01; San Francisco County; California,1690300,166944,06,075,045201,San Francisco
+Census Tract 452.02; San Francisco County; California,1708300,133977,06,075,045202,San Francisco
+Census Tract 476; San Francisco County; California,1203000,180000,06,075,047600,San Francisco
+Census Tract 477.01; San Francisco County; California,1546400,121923,06,075,047701,San Francisco
+Census Tract 477.02; San Francisco County; California,1558500,112500,06,075,047702,San Francisco
+Census Tract 478.01; San Francisco County; California,1656400,172375,06,075,047801,San Francisco
+Census Tract 478.02; San Francisco County; California,1540000,129415,06,075,047802,San Francisco
+Census Tract 479.02; San Francisco County; California,1562500,125750,06,075,047902,San Francisco
+Census Tract 479.03; San Francisco County; California,1545500,144766,06,075,047903,San Francisco
+Census Tract 479.04; San Francisco County; California,1631000,105577,06,075,047904,San Francisco
+Census Tract 601; San Francisco County; California,-666666666,219750,06,075,060100,San Francisco
+Census Tract 604; San Francisco County; California,1024000,77045,06,075,060400,San Francisco
+Census Tract 605.02; San Francisco County; California,958700,39559,06,075,060502,San Francisco
+Census Tract 607.01; San Francisco County; California,1587400,231225,06,075,060701,San Francisco
+Census Tract 607.02; San Francisco County; California,486900,147903,06,075,060702,San Francisco
+Census Tract 607.03; San Francisco County; California,921200,179727,06,075,060703,San Francisco
+Census Tract 610; San Francisco County; California,966000,155968,06,075,061000,San Francisco
+Census Tract 611.01; San Francisco County; California,2000001,24167,06,075,061101,San Francisco
+Census Tract 611.02; San Francisco County; California,1051300,28958,06,075,061102,San Francisco
+Census Tract 612; San Francisco County; California,1046900,128380,06,075,061200,San Francisco
+Census Tract 614.01; San Francisco County; California,1164800,148598,06,075,061401,San Francisco
+Census Tract 614.02; San Francisco County; California,2000001,226290,06,075,061402,San Francisco
+Census Tract 615.01; San Francisco County; California,1540200,229363,06,075,061501,San Francisco
+Census Tract 615.02; San Francisco County; California,1554100,122422,06,075,061502,San Francisco
+Census Tract 615.03; San Francisco County; California,923100,188441,06,075,061503,San Francisco
+Census Tract 615.04; San Francisco County; California,1837400,231414,06,075,061504,San Francisco
+Census Tract 615.05; San Francisco County; California,1381300,250001,06,075,061505,San Francisco
+Census Tract 615.06; San Francisco County; California,1322700,250001,06,075,061506,San Francisco
+Census Tract 615.07; San Francisco County; California,-666666666,118661,06,075,061507,San Francisco
+Census Tract 615.08; San Francisco County; California,1290800,157314,06,075,061508,San Francisco
+Census Tract 9802; San Francisco County; California,-666666666,-666666666,06,075,980200,San Francisco
+Census Tract 9803; San Francisco County; California,-666666666,107188,06,075,980300,San Francisco
+Census Tract 9804.01; San Francisco County; California,-666666666,-666666666,06,075,980401,San Francisco
+Census Tract 9805.01; San Francisco County; California,-666666666,12908,06,075,980501,San Francisco
+Census Tract 9806; San Francisco County; California,893200,154375,06,075,980600,San Francisco
+Census Tract 9809; San Francisco County; California,-666666666,-666666666,06,075,980900,San Francisco
+Census Tract 9901; San Francisco County; California,-666666666,-666666666,06,075,990100,San Francisco
+Census Tract 9902; San Francisco County; California,-666666666,-666666666,06,075,990200,San Francisco
+Census Tract 6001; San Mateo County; California,1240900,156310,06,081,600100,San Mateo
+Census Tract 6002; San Mateo County; California,1175600,144000,06,081,600200,San Mateo
+Census Tract 6003; San Mateo County; California,1183800,159853,06,081,600300,San Mateo
+Census Tract 6004.01; San Mateo County; California,1013500,157083,06,081,600401,San Mateo
+Census Tract 6004.02; San Mateo County; California,1001600,146161,06,081,600402,San Mateo
+Census Tract 6005.01; San Mateo County; California,926200,134118,06,081,600501,San Mateo
+Census Tract 6005.02; San Mateo County; California,1122300,136182,06,081,600502,San Mateo
+Census Tract 6006; San Mateo County; California,985100,100240,06,081,600600,San Mateo
+Census Tract 6007.01; San Mateo County; California,1023000,93077,06,081,600701,San Mateo
+Census Tract 6007.02; San Mateo County; California,1236400,119803,06,081,600702,San Mateo
+Census Tract 6008; San Mateo County; California,1157500,91042,06,081,600800,San Mateo
+Census Tract 6009; San Mateo County; California,1333900,153438,06,081,600900,San Mateo
+Census Tract 6010; San Mateo County; California,1164700,126406,06,081,601000,San Mateo
+Census Tract 6011; San Mateo County; California,1204700,161439,06,081,601100,San Mateo
+Census Tract 6012; San Mateo County; California,1250000,161293,06,081,601200,San Mateo
+Census Tract 6013.01; San Mateo County; California,1036500,82232,06,081,601301,San Mateo
+Census Tract 6013.02; San Mateo County; California,961700,98417,06,081,601302,San Mateo
+Census Tract 6014; San Mateo County; California,1145900,118712,06,081,601400,San Mateo
+Census Tract 6015.01; San Mateo County; California,1169300,190081,06,081,601501,San Mateo
+Census Tract 6015.02; San Mateo County; California,1480000,101563,06,081,601502,San Mateo
+Census Tract 6016.01; San Mateo County; California,314800,122672,06,081,601601,San Mateo
+Census Tract 6016.03; San Mateo County; California,1137000,108476,06,081,601603,San Mateo
+Census Tract 6016.04; San Mateo County; California,655300,137727,06,081,601604,San Mateo
+Census Tract 6016.05; San Mateo County; California,1155000,142406,06,081,601605,San Mateo
+Census Tract 6017; San Mateo County; California,1076300,186974,06,081,601700,San Mateo
+Census Tract 6018; San Mateo County; California,1325600,143138,06,081,601800,San Mateo
+Census Tract 6019.01; San Mateo County; California,1280300,103472,06,081,601901,San Mateo
+Census Tract 6019.02; San Mateo County; California,951600,125096,06,081,601902,San Mateo
+Census Tract 6020.01; San Mateo County; California,1396300,176389,06,081,602001,San Mateo
+Census Tract 6020.02; San Mateo County; California,1114700,162143,06,081,602002,San Mateo
+Census Tract 6021; San Mateo County; California,1278000,82679,06,081,602100,San Mateo
+Census Tract 6022.01; San Mateo County; California,1170500,92617,06,081,602201,San Mateo
+Census Tract 6022.02; San Mateo County; California,949500,92191,06,081,602202,San Mateo
+Census Tract 6023; San Mateo County; California,1144800,146750,06,081,602300,San Mateo
+Census Tract 6024; San Mateo County; California,1237400,120699,06,081,602400,San Mateo
+Census Tract 6025; San Mateo County; California,1295800,161279,06,081,602500,San Mateo
+Census Tract 6026.01; San Mateo County; California,1118200,149044,06,081,602601,San Mateo
+Census Tract 6026.02; San Mateo County; California,954100,170274,06,081,602602,San Mateo
+Census Tract 6027; San Mateo County; California,1332400,162458,06,081,602700,San Mateo
+Census Tract 6028; San Mateo County; California,1133700,189263,06,081,602800,San Mateo
+Census Tract 6029; San Mateo County; California,1235200,143287,06,081,602900,San Mateo
+Census Tract 6030; San Mateo County; California,1254600,146000,06,081,603000,San Mateo
+Census Tract 6031; San Mateo County; California,1332200,220250,06,081,603100,San Mateo
+Census Tract 6032; San Mateo County; California,1287100,163882,06,081,603200,San Mateo
+Census Tract 6033; San Mateo County; California,1234000,158819,06,081,603300,San Mateo
+Census Tract 6034; San Mateo County; California,1287500,124564,06,081,603400,San Mateo
+Census Tract 6037; San Mateo County; California,1383900,140670,06,081,603700,San Mateo
+Census Tract 6038.01; San Mateo County; California,621600,100893,06,081,603801,San Mateo
+Census Tract 6038.02; San Mateo County; California,1547300,150054,06,081,603802,San Mateo
+Census Tract 6039; San Mateo County; California,1315600,127155,06,081,603900,San Mateo
+Census Tract 6040; San Mateo County; California,1304100,174850,06,081,604000,San Mateo
+Census Tract 6041.02; San Mateo County; California,659500,100789,06,081,604102,San Mateo
+Census Tract 6041.03; San Mateo County; California,1120600,112439,06,081,604103,San Mateo
+Census Tract 6041.04; San Mateo County; California,851200,130077,06,081,604104,San Mateo
+Census Tract 6042; San Mateo County; California,989500,175882,06,081,604200,San Mateo
+Census Tract 6044; San Mateo County; California,1204500,133654,06,081,604400,San Mateo
+Census Tract 6045; San Mateo County; California,1989200,188750,06,081,604500,San Mateo
+Census Tract 6046; San Mateo County; California,2000001,192054,06,081,604600,San Mateo
+Census Tract 6047; San Mateo County; California,2000001,226667,06,081,604700,San Mateo
+Census Tract 6048; San Mateo County; California,2000001,158235,06,081,604800,San Mateo
+Census Tract 6049; San Mateo County; California,2000001,148421,06,081,604900,San Mateo
+Census Tract 6050; San Mateo County; California,2000001,222614,06,081,605000,San Mateo
+Census Tract 6051; San Mateo County; California,2000001,172054,06,081,605100,San Mateo
+Census Tract 6052; San Mateo County; California,2000001,218818,06,081,605200,San Mateo
+Census Tract 6053; San Mateo County; California,2000001,170598,06,081,605300,San Mateo
+Census Tract 6054; San Mateo County; California,2000001,166972,06,081,605400,San Mateo
+Census Tract 6055.01; San Mateo County; California,1510600,101450,06,081,605501,San Mateo
+Census Tract 6055.02; San Mateo County; California,1659600,205372,06,081,605502,San Mateo
+Census Tract 6056; San Mateo County; California,2000001,250001,06,081,605600,San Mateo
+Census Tract 6057; San Mateo County; California,2000001,250001,06,081,605700,San Mateo
+Census Tract 6058; San Mateo County; California,2000001,213667,06,081,605800,San Mateo
+Census Tract 6059.01; San Mateo County; California,1434800,149231,06,081,605901,San Mateo
+Census Tract 6059.02; San Mateo County; California,1067900,98299,06,081,605902,San Mateo
+Census Tract 6060; San Mateo County; California,841800,108438,06,081,606000,San Mateo
+Census Tract 6061; San Mateo County; California,1221000,135972,06,081,606100,San Mateo
+Census Tract 6062.01; San Mateo County; California,1222700,87050,06,081,606201,San Mateo
+Census Tract 6062.02; San Mateo County; California,1092900,138250,06,081,606202,San Mateo
+Census Tract 6063; San Mateo County; California,1388400,156820,06,081,606300,San Mateo
+Census Tract 6064; San Mateo County; California,1350500,130521,06,081,606400,San Mateo
+Census Tract 6065; San Mateo County; California,2000001,211750,06,081,606500,San Mateo
+Census Tract 6066; San Mateo County; California,2000001,170313,06,081,606600,San Mateo
+Census Tract 6067; San Mateo County; California,2000001,184973,06,081,606700,San Mateo
+Census Tract 6068; San Mateo County; California,2000001,201563,06,081,606800,San Mateo
+Census Tract 6069; San Mateo County; California,2000001,250001,06,081,606900,San Mateo
+Census Tract 6070; San Mateo County; California,2000001,222768,06,081,607000,San Mateo
+Census Tract 6071; San Mateo County; California,2000001,250001,06,081,607100,San Mateo
+Census Tract 6072; San Mateo County; California,1834600,126314,06,081,607200,San Mateo
+Census Tract 6073; San Mateo County; California,2000001,243281,06,081,607300,San Mateo
+Census Tract 6074; San Mateo County; California,1248200,148194,06,081,607400,San Mateo
+Census Tract 6075; San Mateo County; California,1673100,233378,06,081,607500,San Mateo
+Census Tract 6076; San Mateo County; California,1592900,133295,06,081,607600,San Mateo
+Census Tract 6077.01; San Mateo County; California,1332200,160893,06,081,607701,San Mateo
+Census Tract 6077.02; San Mateo County; California,1371900,146607,06,081,607702,San Mateo
+Census Tract 6078; San Mateo County; California,1450600,186106,06,081,607800,San Mateo
+Census Tract 6079; San Mateo County; California,1104200,152610,06,081,607900,San Mateo
+Census Tract 6080.01; San Mateo County; California,1411500,192981,06,081,608001,San Mateo
+Census Tract 6080.02; San Mateo County; California,1803700,242826,06,081,608002,San Mateo
+Census Tract 6080.13; San Mateo County; California,1919700,180156,06,081,608013,San Mateo
+Census Tract 6080.23; San Mateo County; California,2000001,250001,06,081,608023,San Mateo
+Census Tract 6080.24; San Mateo County; California,1609700,204659,06,081,608024,San Mateo
+Census Tract 6080.25; San Mateo County; California,1354700,149896,06,081,608025,San Mateo
+Census Tract 6081; San Mateo County; California,1617600,209074,06,081,608100,San Mateo
+Census Tract 6082; San Mateo County; California,1785500,233094,06,081,608200,San Mateo
+Census Tract 6083; San Mateo County; California,2000001,196101,06,081,608300,San Mateo
+Census Tract 6084; San Mateo County; California,1408500,145089,06,081,608400,San Mateo
+Census Tract 6085.01; San Mateo County; California,1787700,177708,06,081,608501,San Mateo
+Census Tract 6085.02; San Mateo County; California,1224200,143826,06,081,608502,San Mateo
+Census Tract 6086; San Mateo County; California,1746700,146389,06,081,608600,San Mateo
+Census Tract 6087; San Mateo County; California,2000001,238466,06,081,608700,San Mateo
+Census Tract 6088; San Mateo County; California,2000001,250001,06,081,608800,San Mateo
+Census Tract 6089; San Mateo County; California,2000001,177895,06,081,608900,San Mateo
+Census Tract 6090; San Mateo County; California,2000001,203636,06,081,609000,San Mateo
+Census Tract 6091; San Mateo County; California,1683500,242750,06,081,609100,San Mateo
+Census Tract 6092.01; San Mateo County; California,2000001,165583,06,081,609201,San Mateo
+Census Tract 6092.02; San Mateo County; California,1938800,186333,06,081,609202,San Mateo
+Census Tract 6093; San Mateo County; California,2000001,250001,06,081,609300,San Mateo
+Census Tract 6094; San Mateo County; California,2000001,250001,06,081,609400,San Mateo
+Census Tract 6095; San Mateo County; California,2000001,250001,06,081,609500,San Mateo
+Census Tract 6096.01; San Mateo County; California,2000001,250001,06,081,609601,San Mateo
+Census Tract 6096.02; San Mateo County; California,2000001,250001,06,081,609602,San Mateo
+Census Tract 6096.03; San Mateo County; California,2000001,247422,06,081,609603,San Mateo
+Census Tract 6097; San Mateo County; California,2000001,250001,06,081,609700,San Mateo
+Census Tract 6098; San Mateo County; California,2000001,250001,06,081,609800,San Mateo
+Census Tract 6099; San Mateo County; California,2000001,250001,06,081,609900,San Mateo
+Census Tract 6100; San Mateo County; California,2000000,164852,06,081,610000,San Mateo
+Census Tract 6101; San Mateo County; California,1516600,128472,06,081,610100,San Mateo
+Census Tract 6102.01; San Mateo County; California,996700,74988,06,081,610201,San Mateo
+Census Tract 6102.02; San Mateo County; California,-666666666,185920,06,081,610202,San Mateo
+Census Tract 6102.03; San Mateo County; California,952400,77604,06,081,610203,San Mateo
+Census Tract 6103.02; San Mateo County; California,276300,142212,06,081,610302,San Mateo
+Census Tract 6103.03; San Mateo County; California,1990100,222107,06,081,610303,San Mateo
+Census Tract 6103.04; San Mateo County; California,1513400,200426,06,081,610304,San Mateo
+Census Tract 6104; San Mateo County; California,1278100,120453,06,081,610400,San Mateo
+Census Tract 6105; San Mateo County; California,1070300,86862,06,081,610500,San Mateo
+Census Tract 6106.01; San Mateo County; California,916100,98167,06,081,610601,San Mateo
+Census Tract 6106.02; San Mateo County; California,1820900,157250,06,081,610602,San Mateo
+Census Tract 6107; San Mateo County; California,1884700,146476,06,081,610700,San Mateo
+Census Tract 6108; San Mateo County; California,980000,105293,06,081,610800,San Mateo
+Census Tract 6109.01; San Mateo County; California,1519800,142793,06,081,610901,San Mateo
+Census Tract 6109.02; San Mateo County; California,1432400,134814,06,081,610902,San Mateo
+Census Tract 6110; San Mateo County; California,1619800,140426,06,081,611000,San Mateo
+Census Tract 6111; San Mateo County; California,2000001,185875,06,081,611100,San Mateo
+Census Tract 6112; San Mateo County; California,2000001,233097,06,081,611200,San Mateo
+Census Tract 6113; San Mateo County; California,2000001,229612,06,081,611300,San Mateo
+Census Tract 6114; San Mateo County; California,2000001,250001,06,081,611400,San Mateo
+Census Tract 6115; San Mateo County; California,2000001,250001,06,081,611500,San Mateo
+Census Tract 6116; San Mateo County; California,2000001,250001,06,081,611600,San Mateo
+Census Tract 6117; San Mateo County; California,1130200,158333,06,081,611700,San Mateo
+Census Tract 6118; San Mateo County; California,1050600,137740,06,081,611800,San Mateo
+Census Tract 6119.01; San Mateo County; California,1133800,121392,06,081,611901,San Mateo
+Census Tract 6119.02; San Mateo County; California,1300600,132863,06,081,611902,San Mateo
+Census Tract 6120.01; San Mateo County; California,919200,130741,06,081,612001,San Mateo
+Census Tract 6120.02; San Mateo County; California,964100,76047,06,081,612002,San Mateo
+Census Tract 6121.01; San Mateo County; California,2000001,123472,06,081,612101,San Mateo
+Census Tract 6121.02; San Mateo County; California,1057200,71769,06,081,612102,San Mateo
+Census Tract 6125; San Mateo County; California,2000001,165521,06,081,612500,San Mateo
+Census Tract 6126; San Mateo County; California,2000001,166685,06,081,612600,San Mateo
+Census Tract 6127; San Mateo County; California,2000001,250001,06,081,612700,San Mateo
+Census Tract 6128; San Mateo County; California,2000001,250001,06,081,612800,San Mateo
+Census Tract 6129; San Mateo County; California,2000001,250001,06,081,612900,San Mateo
+Census Tract 6130; San Mateo County; California,2000001,250001,06,081,613000,San Mateo
+Census Tract 6132; San Mateo County; California,2000001,250001,06,081,613200,San Mateo
+Census Tract 6133; San Mateo County; California,2000001,250001,06,081,613300,San Mateo
+Census Tract 6134; San Mateo County; California,2000001,250001,06,081,613400,San Mateo
+Census Tract 6135.01; San Mateo County; California,1398300,172869,06,081,613501,San Mateo
+Census Tract 6135.02; San Mateo County; California,1471300,177083,06,081,613502,San Mateo
+Census Tract 6136; San Mateo County; California,1364100,163250,06,081,613600,San Mateo
+Census Tract 6137.01; San Mateo County; California,1630100,160417,06,081,613701,San Mateo
+Census Tract 6137.02; San Mateo County; California,1250000,112609,06,081,613702,San Mateo
+Census Tract 6138; San Mateo County; California,1114800,222881,06,081,613800,San Mateo
+Census Tract 6139; San Mateo County; California,2000001,238953,06,081,613900,San Mateo
+Census Tract 6140; San Mateo County; California,1582300,212067,06,081,614000,San Mateo
+Census Tract 9843; San Mateo County; California,-666666666,-666666666,06,081,984300,San Mateo
+Census Tract 9901; San Mateo County; California,-666666666,-666666666,06,081,990100,San Mateo
+Census Tract 5001; Santa Clara County; California,1007100,163061,06,085,500100,Santa Clara
+Census Tract 5002; Santa Clara County; California,1148300,115541,06,085,500200,Santa Clara
+Census Tract 5003; Santa Clara County; California,1095000,107431,06,085,500300,Santa Clara
+Census Tract 5004; Santa Clara County; California,1635000,152973,06,085,500400,Santa Clara
+Census Tract 5005; Santa Clara County; California,1644300,166514,06,085,500500,Santa Clara
+Census Tract 5006; Santa Clara County; California,1737100,140045,06,085,500600,Santa Clara
+Census Tract 5008; Santa Clara County; California,1054800,151357,06,085,500800,Santa Clara
+Census Tract 5009.01; Santa Clara County; California,928700,72112,06,085,500901,Santa Clara
+Census Tract 5009.02; Santa Clara County; California,-666666666,42955,06,085,500902,Santa Clara
+Census Tract 5010; Santa Clara County; California,1027900,58775,06,085,501000,Santa Clara
+Census Tract 5011.01; Santa Clara County; California,901900,105138,06,085,501101,Santa Clara
+Census Tract 5011.02; Santa Clara County; California,1160300,144609,06,085,501102,Santa Clara
+Census Tract 5012; Santa Clara County; California,995000,108913,06,085,501200,Santa Clara
+Census Tract 5013; Santa Clara County; California,1474400,145260,06,085,501300,Santa Clara
+Census Tract 5014.01; Santa Clara County; California,839300,80216,06,085,501401,Santa Clara
+Census Tract 5014.02; Santa Clara County; California,1045700,94491,06,085,501402,Santa Clara
+Census Tract 5015.01; Santa Clara County; California,767600,81859,06,085,501501,Santa Clara
+Census Tract 5015.02; Santa Clara County; California,1055900,111089,06,085,501502,Santa Clara
+Census Tract 5016.01; Santa Clara County; California,1037300,120770,06,085,501601,Santa Clara
+Census Tract 5016.02; Santa Clara County; California,889700,58466,06,085,501602,Santa Clara
+Census Tract 5017; Santa Clara County; California,984800,94736,06,085,501700,Santa Clara
+Census Tract 5018; Santa Clara County; California,1393000,142235,06,085,501800,Santa Clara
+Census Tract 5019.01; Santa Clara County; California,1074000,147727,06,085,501901,Santa Clara
+Census Tract 5019.02; Santa Clara County; California,885100,151140,06,085,501902,Santa Clara
+Census Tract 5020.01; Santa Clara County; California,1091300,94794,06,085,502001,Santa Clara
+Census Tract 5020.02; Santa Clara County; California,1121100,117969,06,085,502002,Santa Clara
+Census Tract 5021.01; Santa Clara County; California,1354300,144038,06,085,502101,Santa Clara
+Census Tract 5021.03; Santa Clara County; California,1339300,91591,06,085,502103,Santa Clara
+Census Tract 5021.04; Santa Clara County; California,1163700,102105,06,085,502104,Santa Clara
+Census Tract 5022.02; Santa Clara County; California,1113500,113958,06,085,502202,Santa Clara
+Census Tract 5022.03; Santa Clara County; California,918900,125750,06,085,502203,Santa Clara
+Census Tract 5022.04; Santa Clara County; California,-666666666,68508,06,085,502204,Santa Clara
+Census Tract 5023.01; Santa Clara County; California,2000001,177692,06,085,502301,Santa Clara
+Census Tract 5023.02; Santa Clara County; California,1944400,127175,06,085,502302,Santa Clara
+Census Tract 5024; Santa Clara County; California,2000001,222311,06,085,502400,Santa Clara
+Census Tract 5025; Santa Clara County; California,1950800,225694,06,085,502500,Santa Clara
+Census Tract 5026.01; Santa Clara County; California,2000001,193125,06,085,502601,Santa Clara
+Census Tract 5026.03; Santa Clara County; California,2000001,206125,06,085,502603,Santa Clara
+Census Tract 5026.04; Santa Clara County; California,806300,110581,06,085,502604,Santa Clara
+Census Tract 5027.01; Santa Clara County; California,1703200,133658,06,085,502701,Santa Clara
+Census Tract 5027.03; Santa Clara County; California,1315500,145541,06,085,502703,Santa Clara
+Census Tract 5027.04; Santa Clara County; California,1978100,183214,06,085,502704,Santa Clara
+Census Tract 5028; Santa Clara County; California,1713000,185962,06,085,502800,Santa Clara
+Census Tract 5029.01; Santa Clara County; California,1510400,135846,06,085,502901,Santa Clara
+Census Tract 5029.02; Santa Clara County; California,1625900,207614,06,085,502902,Santa Clara
+Census Tract 5029.03; Santa Clara County; California,1760700,250001,06,085,502903,Santa Clara
+Census Tract 5029.06; Santa Clara County; California,1540400,126438,06,085,502906,Santa Clara
+Census Tract 5029.07; Santa Clara County; California,1588700,213056,06,085,502907,Santa Clara
+Census Tract 5029.08; Santa Clara County; California,1592700,166382,06,085,502908,Santa Clara
+Census Tract 5029.09; Santa Clara County; California,1254500,101607,06,085,502909,Santa Clara
+Census Tract 5029.10; Santa Clara County; California,1331900,110091,06,085,502910,Santa Clara
+Census Tract 5030.01; Santa Clara County; California,1778400,148750,06,085,503001,Santa Clara
+Census Tract 5030.02; Santa Clara County; California,1650000,139863,06,085,503002,Santa Clara
+Census Tract 5030.03; Santa Clara County; California,1560500,207000,06,085,503003,Santa Clara
+Census Tract 5031.05; Santa Clara County; California,932400,61838,06,085,503105,Santa Clara
+Census Tract 5031.10; Santa Clara County; California,717200,77353,06,085,503110,Santa Clara
+Census Tract 5031.11; Santa Clara County; California,885100,133628,06,085,503111,Santa Clara
+Census Tract 5031.12; Santa Clara County; California,880100,76156,06,085,503112,Santa Clara
+Census Tract 5031.13; Santa Clara County; California,1065000,95625,06,085,503113,Santa Clara
+Census Tract 5031.16; Santa Clara County; California,363100,109509,06,085,503116,Santa Clara
+Census Tract 5031.17; Santa Clara County; California,834700,79205,06,085,503117,Santa Clara
+Census Tract 5031.18; Santa Clara County; California,742900,98527,06,085,503118,Santa Clara
+Census Tract 5031.21; Santa Clara County; California,691200,92607,06,085,503121,Santa Clara
+Census Tract 5031.22; Santa Clara County; California,234200,46371,06,085,503122,Santa Clara
+Census Tract 5031.23; Santa Clara County; California,174600,65525,06,085,503123,Santa Clara
+Census Tract 5031.24; Santa Clara County; California,1050300,124229,06,085,503124,Santa Clara
+Census Tract 5031.25; Santa Clara County; California,1506900,160833,06,085,503125,Santa Clara
+Census Tract 5031.26; Santa Clara County; California,791000,178929,06,085,503126,Santa Clara
+Census Tract 5031.27; Santa Clara County; California,966100,191908,06,085,503127,Santa Clara
+Census Tract 5032.07; Santa Clara County; California,1130400,145278,06,085,503207,Santa Clara
+Census Tract 5032.08; Santa Clara County; California,963300,163558,06,085,503208,Santa Clara
+Census Tract 5032.10; Santa Clara County; California,975400,120729,06,085,503210,Santa Clara
+Census Tract 5032.11; Santa Clara County; California,1033800,104677,06,085,503211,Santa Clara
+Census Tract 5032.12; Santa Clara County; California,1099500,128750,06,085,503212,Santa Clara
+Census Tract 5032.13; Santa Clara County; California,341800,72174,06,085,503213,Santa Clara
+Census Tract 5032.17; Santa Clara County; California,804700,81786,06,085,503217,Santa Clara
+Census Tract 5032.18; Santa Clara County; California,888900,53036,06,085,503218,Santa Clara
+Census Tract 5032.19; Santa Clara County; California,768600,60451,06,085,503219,Santa Clara
+Census Tract 5032.20; Santa Clara County; California,717500,96705,06,085,503220,Santa Clara
+Census Tract 5032.21; Santa Clara County; California,789700,49323,06,085,503221,Santa Clara
+Census Tract 5032.22; Santa Clara County; California,220400,122526,06,085,503222,Santa Clara
+Census Tract 5033.04; Santa Clara County; California,817600,101039,06,085,503304,Santa Clara
+Census Tract 5033.05; Santa Clara County; California,959700,103000,06,085,503305,Santa Clara
+Census Tract 5033.06; Santa Clara County; California,796800,119091,06,085,503306,Santa Clara
+Census Tract 5033.12; Santa Clara County; California,1266200,176607,06,085,503312,Santa Clara
+Census Tract 5033.13; Santa Clara County; California,1675400,250001,06,085,503313,Santa Clara
+Census Tract 5033.15; Santa Clara County; California,978200,152083,06,085,503315,Santa Clara
+Census Tract 5033.21; Santa Clara County; California,1349400,152238,06,085,503321,Santa Clara
+Census Tract 5033.22; Santa Clara County; California,1157300,151250,06,085,503322,Santa Clara
+Census Tract 5033.23; Santa Clara County; California,1132700,169484,06,085,503323,Santa Clara
+Census Tract 5033.24; Santa Clara County; California,1439700,170399,06,085,503324,Santa Clara
+Census Tract 5033.25; Santa Clara County; California,1184400,145991,06,085,503325,Santa Clara
+Census Tract 5033.26; Santa Clara County; California,1892100,235673,06,085,503326,Santa Clara
+Census Tract 5033.27; Santa Clara County; California,1231600,172381,06,085,503327,Santa Clara
+Census Tract 5033.29; Santa Clara County; California,1711600,217369,06,085,503329,Santa Clara
+Census Tract 5033.30; Santa Clara County; California,1939100,250001,06,085,503330,Santa Clara
+Census Tract 5033.31; Santa Clara County; California,1234700,126324,06,085,503331,Santa Clara
+Census Tract 5033.32; Santa Clara County; California,999800,132969,06,085,503332,Santa Clara
+Census Tract 5033.33; Santa Clara County; California,1311400,213003,06,085,503333,Santa Clara
+Census Tract 5033.36; Santa Clara County; California,982100,190000,06,085,503336,Santa Clara
+Census Tract 5033.37; Santa Clara County; California,797800,159904,06,085,503337,Santa Clara
+Census Tract 5033.38; Santa Clara County; California,2000001,250001,06,085,503338,Santa Clara
+Census Tract 5033.39; Santa Clara County; California,2000001,250001,06,085,503339,Santa Clara
+Census Tract 5034.01; Santa Clara County; California,840600,111576,06,085,503401,Santa Clara
+Census Tract 5034.02; Santa Clara County; California,870900,79306,06,085,503402,Santa Clara
+Census Tract 5035.04; Santa Clara County; California,846300,139180,06,085,503504,Santa Clara
+Census Tract 5035.06; Santa Clara County; California,894800,101146,06,085,503506,Santa Clara
+Census Tract 5035.07; Santa Clara County; California,1069000,168716,06,085,503507,Santa Clara
+Census Tract 5035.08; Santa Clara County; California,924100,125469,06,085,503508,Santa Clara
+Census Tract 5035.09; Santa Clara County; California,1003200,151786,06,085,503509,Santa Clara
+Census Tract 5035.10; Santa Clara County; California,916000,135926,06,085,503510,Santa Clara
+Census Tract 5035.11; Santa Clara County; California,1016400,125972,06,085,503511,Santa Clara
+Census Tract 5036.01; Santa Clara County; California,923700,98021,06,085,503601,Santa Clara
+Census Tract 5036.02; Santa Clara County; California,782700,98611,06,085,503602,Santa Clara
+Census Tract 5037.03; Santa Clara County; California,940600,105455,06,085,503703,Santa Clara
+Census Tract 5037.07; Santa Clara County; California,680900,109000,06,085,503707,Santa Clara
+Census Tract 5037.08; Santa Clara County; California,959400,103446,06,085,503708,Santa Clara
+Census Tract 5037.09; Santa Clara County; California,1080000,78089,06,085,503709,Santa Clara
+Census Tract 5037.10; Santa Clara County; California,925200,43125,06,085,503710,Santa Clara
+Census Tract 5037.11; Santa Clara County; California,928600,109167,06,085,503711,Santa Clara
+Census Tract 5037.12; Santa Clara County; California,652900,50612,06,085,503712,Santa Clara
+Census Tract 5037.13; Santa Clara County; California,512200,68636,06,085,503713,Santa Clara
+Census Tract 5038.02; Santa Clara County; California,1135600,114023,06,085,503802,Santa Clara
+Census Tract 5038.03; Santa Clara County; California,1128900,190855,06,085,503803,Santa Clara
+Census Tract 5038.04; Santa Clara County; California,1017100,141289,06,085,503804,Santa Clara
+Census Tract 5039.02; Santa Clara County; California,936700,121083,06,085,503902,Santa Clara
+Census Tract 5039.03; Santa Clara County; California,1075600,131806,06,085,503903,Santa Clara
+Census Tract 5040.01; Santa Clara County; California,843900,87364,06,085,504001,Santa Clara
+Census Tract 5040.02; Santa Clara County; California,934300,92091,06,085,504002,Santa Clara
+Census Tract 5041.01; Santa Clara County; California,945700,144167,06,085,504101,Santa Clara
+Census Tract 5041.02; Santa Clara County; California,1002600,156450,06,085,504102,Santa Clara
+Census Tract 5042.01; Santa Clara County; California,1279400,197750,06,085,504201,Santa Clara
+Census Tract 5042.02; Santa Clara County; California,1614200,229028,06,085,504202,Santa Clara
+Census Tract 5043.07; Santa Clara County; California,1276100,154801,06,085,504307,Santa Clara
+Census Tract 5043.08; Santa Clara County; California,1678800,212941,06,085,504308,Santa Clara
+Census Tract 5043.11; Santa Clara County; California,1315200,173106,06,085,504311,Santa Clara
+Census Tract 5043.14; Santa Clara County; California,1446600,210357,06,085,504314,Santa Clara
+Census Tract 5043.15; Santa Clara County; California,1220000,182784,06,085,504315,Santa Clara
+Census Tract 5043.16; Santa Clara County; California,1128800,192188,06,085,504316,Santa Clara
+Census Tract 5043.17; Santa Clara County; California,1360600,180859,06,085,504317,Santa Clara
+Census Tract 5043.18; Santa Clara County; California,292000,106535,06,085,504318,Santa Clara
+Census Tract 5043.19; Santa Clara County; California,1330500,227279,06,085,504319,Santa Clara
+Census Tract 5043.20; Santa Clara County; California,1392400,183571,06,085,504320,Santa Clara
+Census Tract 5043.21; Santa Clara County; California,1312700,189867,06,085,504321,Santa Clara
+Census Tract 5043.22; Santa Clara County; California,1121100,167583,06,085,504322,Santa Clara
+Census Tract 5043.23; Santa Clara County; California,1193100,161552,06,085,504323,Santa Clara
+Census Tract 5044.10; Santa Clara County; California,1225900,153523,06,085,504410,Santa Clara
+Census Tract 5044.11; Santa Clara County; California,1204100,166354,06,085,504411,Santa Clara
+Census Tract 5044.12; Santa Clara County; California,999200,149659,06,085,504412,Santa Clara
+Census Tract 5044.13; Santa Clara County; California,1233200,155982,06,085,504413,Santa Clara
+Census Tract 5044.14; Santa Clara County; California,1720200,165761,06,085,504414,Santa Clara
+Census Tract 5044.15; Santa Clara County; California,1528100,213654,06,085,504415,Santa Clara
+Census Tract 5044.16; Santa Clara County; California,1330900,190981,06,085,504416,Santa Clara
+Census Tract 5044.18; Santa Clara County; California,1016600,116310,06,085,504418,Santa Clara
+Census Tract 5044.21; Santa Clara County; California,1596900,172500,06,085,504421,Santa Clara
+Census Tract 5044.22; Santa Clara County; California,1280200,141111,06,085,504422,Santa Clara
+Census Tract 5044.23; Santa Clara County; California,1340500,181250,06,085,504423,Santa Clara
+Census Tract 5044.24; Santa Clara County; California,1677900,153333,06,085,504424,Santa Clara
+Census Tract 5045.05; Santa Clara County; California,1201700,229572,06,085,504505,Santa Clara
+Census Tract 5045.06; Santa Clara County; California,739100,164879,06,085,504506,Santa Clara
+Census Tract 5045.07; Santa Clara County; California,1213500,163724,06,085,504507,Santa Clara
+Census Tract 5045.08; Santa Clara County; California,1301100,186083,06,085,504508,Santa Clara
+Census Tract 5045.09; Santa Clara County; California,1518400,181165,06,085,504509,Santa Clara
+Census Tract 5045.10; Santa Clara County; California,962500,159186,06,085,504510,Santa Clara
+Census Tract 5046.01; Santa Clara County; California,188800,74250,06,085,504601,Santa Clara
+Census Tract 5046.02; Santa Clara County; California,1080800,121953,06,085,504602,Santa Clara
+Census Tract 5047; Santa Clara County; California,-666666666,194917,06,085,504700,Santa Clara
+Census Tract 5048.02; Santa Clara County; California,386300,116525,06,085,504802,Santa Clara
+Census Tract 5048.05; Santa Clara County; California,250000,149207,06,085,504805,Santa Clara
+Census Tract 5048.06; Santa Clara County; California,1367500,158750,06,085,504806,Santa Clara
+Census Tract 5048.07; Santa Clara County; California,1102800,230829,06,085,504807,Santa Clara
+Census Tract 5048.08; Santa Clara County; California,1595600,117054,06,085,504808,Santa Clara
+Census Tract 5049.02; Santa Clara County; California,1455900,196797,06,085,504902,Santa Clara
+Census Tract 5049.03; Santa Clara County; California,1699800,226711,06,085,504903,Santa Clara
+Census Tract 5050.06; Santa Clara County; California,1198200,240086,06,085,505006,Santa Clara
+Census Tract 5050.07; Santa Clara County; California,1438000,164115,06,085,505007,Santa Clara
+Census Tract 5050.10; Santa Clara County; California,1534600,202663,06,085,505010,Santa Clara
+Census Tract 5050.11; Santa Clara County; California,1293300,156446,06,085,505011,Santa Clara
+Census Tract 5050.12; Santa Clara County; California,-666666666,218750,06,085,505012,Santa Clara
+Census Tract 5050.13; Santa Clara County; California,-666666666,215775,06,085,505013,Santa Clara
+Census Tract 5050.14; Santa Clara County; California,308900,159833,06,085,505014,Santa Clara
+Census Tract 5050.15; Santa Clara County; California,279300,167422,06,085,505015,Santa Clara
+Census Tract 5051; Santa Clara County; California,991000,115395,06,085,505100,Santa Clara
+Census Tract 5052.02; Santa Clara County; California,1140200,164928,06,085,505202,Santa Clara
+Census Tract 5052.03; Santa Clara County; California,1198700,139028,06,085,505203,Santa Clara
+Census Tract 5053.01; Santa Clara County; California,1573900,200781,06,085,505301,Santa Clara
+Census Tract 5053.02; Santa Clara County; California,1615900,213365,06,085,505302,Santa Clara
+Census Tract 5053.03; Santa Clara County; California,1515200,124491,06,085,505303,Santa Clara
+Census Tract 5053.04; Santa Clara County; California,1707800,226731,06,085,505304,Santa Clara
+Census Tract 5053.05; Santa Clara County; California,1725900,205550,06,085,505305,Santa Clara
+Census Tract 5054.01; Santa Clara County; California,1027000,162000,06,085,505401,Santa Clara
+Census Tract 5054.02; Santa Clara County; California,1544300,167457,06,085,505402,Santa Clara
+Census Tract 5054.03; Santa Clara County; California,1281600,182500,06,085,505403,Santa Clara
+Census Tract 5055; Santa Clara County; California,1686500,171855,06,085,505500,Santa Clara
+Census Tract 5056; Santa Clara County; California,1446000,140263,06,085,505600,Santa Clara
+Census Tract 5057; Santa Clara County; California,1510100,125740,06,085,505700,Santa Clara
+Census Tract 5058; Santa Clara County; California,1502500,169722,06,085,505800,Santa Clara
+Census Tract 5059.01; Santa Clara County; California,1677800,182763,06,085,505901,Santa Clara
+Census Tract 5059.02; Santa Clara County; California,1396400,107079,06,085,505902,Santa Clara
+Census Tract 5060; Santa Clara County; California,1541100,197202,06,085,506000,Santa Clara
+Census Tract 5061.01; Santa Clara County; California,2000001,190750,06,085,506101,Santa Clara
+Census Tract 5061.02; Santa Clara County; California,1732100,189439,06,085,506102,Santa Clara
+Census Tract 5061.03; Santa Clara County; California,2000001,231563,06,085,506103,Santa Clara
+Census Tract 5062.02; Santa Clara County; California,2000001,189032,06,085,506202,Santa Clara
+Census Tract 5062.03; Santa Clara County; California,793500,142791,06,085,506203,Santa Clara
+Census Tract 5062.04; Santa Clara County; California,1758400,200288,06,085,506204,Santa Clara
+Census Tract 5063.01; Santa Clara County; California,1240600,138411,06,085,506301,Santa Clara
+Census Tract 5063.02; Santa Clara County; California,1709700,182908,06,085,506302,Santa Clara
+Census Tract 5063.04; Santa Clara County; California,1638000,113893,06,085,506304,Santa Clara
+Census Tract 5063.05; Santa Clara County; California,1675600,96150,06,085,506305,Santa Clara
+Census Tract 5064.01; Santa Clara County; California,1513200,172134,06,085,506401,Santa Clara
+Census Tract 5064.02; Santa Clara County; California,1628100,121413,06,085,506402,Santa Clara
+Census Tract 5065.02; Santa Clara County; California,1168200,143500,06,085,506502,Santa Clara
+Census Tract 5065.03; Santa Clara County; California,1727600,111225,06,085,506503,Santa Clara
+Census Tract 5065.04; Santa Clara County; California,853900,104787,06,085,506504,Santa Clara
+Census Tract 5065.05; Santa Clara County; California,1022700,115833,06,085,506505,Santa Clara
+Census Tract 5066.01; Santa Clara County; California,1744800,133194,06,085,506601,Santa Clara
+Census Tract 5066.03; Santa Clara County; California,1711200,250001,06,085,506603,Santa Clara
+Census Tract 5066.04; Santa Clara County; California,1878300,191843,06,085,506604,Santa Clara
+Census Tract 5066.05; Santa Clara County; California,1748900,139265,06,085,506605,Santa Clara
+Census Tract 5066.06; Santa Clara County; California,1614500,133700,06,085,506606,Santa Clara
+Census Tract 5067.01; Santa Clara County; California,2000001,228173,06,085,506701,Santa Clara
+Census Tract 5067.02; Santa Clara County; California,1600100,122050,06,085,506702,Santa Clara
+Census Tract 5067.03; Santa Clara County; California,1532300,154149,06,085,506703,Santa Clara
+Census Tract 5068.01; Santa Clara County; California,2000001,250001,06,085,506801,Santa Clara
+Census Tract 5068.02; Santa Clara County; California,1782500,202796,06,085,506802,Santa Clara
+Census Tract 5068.03; Santa Clara County; California,1729300,194219,06,085,506803,Santa Clara
+Census Tract 5068.04; Santa Clara County; California,1838500,221071,06,085,506804,Santa Clara
+Census Tract 5069; Santa Clara County; California,2000001,222166,06,085,506900,Santa Clara
+Census Tract 5070.02; Santa Clara County; California,2000001,250001,06,085,507002,Santa Clara
+Census Tract 5070.03; Santa Clara County; California,2000001,250001,06,085,507003,Santa Clara
+Census Tract 5070.04; Santa Clara County; California,2000001,175347,06,085,507004,Santa Clara
+Census Tract 5071; Santa Clara County; California,2000001,159821,06,085,507100,Santa Clara
+Census Tract 5072.03; Santa Clara County; California,1977700,224464,06,085,507203,Santa Clara
+Census Tract 5072.05; Santa Clara County; California,2000001,244521,06,085,507205,Santa Clara
+Census Tract 5072.06; Santa Clara County; California,2000001,250001,06,085,507206,Santa Clara
+Census Tract 5073.01; Santa Clara County; California,2000001,244207,06,085,507301,Santa Clara
+Census Tract 5073.02; Santa Clara County; California,2000001,250001,06,085,507302,Santa Clara
+Census Tract 5074.01; Santa Clara County; California,2000001,244046,06,085,507401,Santa Clara
+Census Tract 5074.02; Santa Clara County; California,2000001,243720,06,085,507402,Santa Clara
+Census Tract 5075; Santa Clara County; California,2000001,214375,06,085,507500,Santa Clara
+Census Tract 5076; Santa Clara County; California,2000001,250001,06,085,507600,Santa Clara
+Census Tract 5077.01; Santa Clara County; California,2000001,234886,06,085,507701,Santa Clara
+Census Tract 5077.02; Santa Clara County; California,2000001,250001,06,085,507702,Santa Clara
+Census Tract 5077.04; Santa Clara County; California,2000001,157014,06,085,507704,Santa Clara
+Census Tract 5077.05; Santa Clara County; California,2000001,250001,06,085,507705,Santa Clara
+Census Tract 5078.05; Santa Clara County; California,2000001,201939,06,085,507805,Santa Clara
+Census Tract 5078.06; Santa Clara County; California,2000001,200887,06,085,507806,Santa Clara
+Census Tract 5078.07; Santa Clara County; California,2000001,250001,06,085,507807,Santa Clara
+Census Tract 5078.08; Santa Clara County; California,2000001,250001,06,085,507808,Santa Clara
+Census Tract 5079.03; Santa Clara County; California,2000001,223571,06,085,507903,Santa Clara
+Census Tract 5079.04; Santa Clara County; California,2000001,250001,06,085,507904,Santa Clara
+Census Tract 5079.05; Santa Clara County; California,2000001,141429,06,085,507905,Santa Clara
+Census Tract 5079.06; Santa Clara County; California,2000001,250001,06,085,507906,Santa Clara
+Census Tract 5080.03; Santa Clara County; California,2000001,198500,06,085,508003,Santa Clara
+Census Tract 5080.04; Santa Clara County; California,2000001,250001,06,085,508004,Santa Clara
+Census Tract 5080.05; Santa Clara County; California,2000001,206389,06,085,508005,Santa Clara
+Census Tract 5080.06; Santa Clara County; California,2000001,240833,06,085,508006,Santa Clara
+Census Tract 5081.01; Santa Clara County; California,2000001,250001,06,085,508101,Santa Clara
+Census Tract 5081.02; Santa Clara County; California,2000001,216094,06,085,508102,Santa Clara
+Census Tract 5082.03; Santa Clara County; California,2000001,250001,06,085,508203,Santa Clara
+Census Tract 5082.04; Santa Clara County; California,2000001,250001,06,085,508204,Santa Clara
+Census Tract 5082.05; Santa Clara County; California,1772300,213981,06,085,508205,Santa Clara
+Census Tract 5082.06; Santa Clara County; California,2000001,250001,06,085,508206,Santa Clara
+Census Tract 5083.01; Santa Clara County; California,2000001,250001,06,085,508301,Santa Clara
+Census Tract 5083.03; Santa Clara County; California,2000001,219081,06,085,508303,Santa Clara
+Census Tract 5083.05; Santa Clara County; California,1662900,121145,06,085,508305,Santa Clara
+Census Tract 5083.06; Santa Clara County; California,2000001,250001,06,085,508306,Santa Clara
+Census Tract 5084.01; Santa Clara County; California,2000001,198816,06,085,508401,Santa Clara
+Census Tract 5084.03; Santa Clara County; California,2000001,250001,06,085,508403,Santa Clara
+Census Tract 5084.04; Santa Clara County; California,2000001,213393,06,085,508404,Santa Clara
+Census Tract 5085.03; Santa Clara County; California,1616500,167763,06,085,508503,Santa Clara
+Census Tract 5085.05; Santa Clara County; California,1978800,205625,06,085,508505,Santa Clara
+Census Tract 5085.07; Santa Clara County; California,978500,174267,06,085,508507,Santa Clara
+Census Tract 5085.08; Santa Clara County; California,2000001,133065,06,085,508508,Santa Clara
+Census Tract 5085.09; Santa Clara County; California,-666666666,161270,06,085,508509,Santa Clara
+Census Tract 5085.10; Santa Clara County; California,1440700,174167,06,085,508510,Santa Clara
+Census Tract 5086.01; Santa Clara County; California,2000001,195804,06,085,508601,Santa Clara
+Census Tract 5086.02; Santa Clara County; California,1855200,180959,06,085,508602,Santa Clara
+Census Tract 5087.05; Santa Clara County; California,1632900,189571,06,085,508705,Santa Clara
+Census Tract 5087.06; Santa Clara County; California,1315500,216210,06,085,508706,Santa Clara
+Census Tract 5087.07; Santa Clara County; California,1530200,173165,06,085,508707,Santa Clara
+Census Tract 5087.08; Santa Clara County; California,1694000,250001,06,085,508708,Santa Clara
+Census Tract 5088; Santa Clara County; California,1925800,143333,06,085,508800,Santa Clara
+Census Tract 5089; Santa Clara County; California,1302300,156726,06,085,508900,Santa Clara
+Census Tract 5090.01; Santa Clara County; California,1662600,162981,06,085,509001,Santa Clara
+Census Tract 5090.02; Santa Clara County; California,1300900,175625,06,085,509002,Santa Clara
+Census Tract 5091.02; Santa Clara County; California,1273800,229505,06,085,509102,Santa Clara
+Census Tract 5091.06; Santa Clara County; California,2000001,159951,06,085,509106,Santa Clara
+Census Tract 5091.07; Santa Clara County; California,1815900,143611,06,085,509107,Santa Clara
+Census Tract 5091.08; Santa Clara County; California,1519700,219063,06,085,509108,Santa Clara
+Census Tract 5091.09; Santa Clara County; California,1686300,250001,06,085,509109,Santa Clara
+Census Tract 5091.10; Santa Clara County; California,1453100,192045,06,085,509110,Santa Clara
+Census Tract 5091.11; Santa Clara County; California,382600,135398,06,085,509111,Santa Clara
+Census Tract 5092.01; Santa Clara County; California,1610000,182611,06,085,509201,Santa Clara
+Census Tract 5092.02; Santa Clara County; California,1823100,228462,06,085,509202,Santa Clara
+Census Tract 5093.02; Santa Clara County; California,2000001,169896,06,085,509302,Santa Clara
+Census Tract 5093.03; Santa Clara County; California,1474500,175288,06,085,509303,Santa Clara
+Census Tract 5093.04; Santa Clara County; California,1634300,207381,06,085,509304,Santa Clara
+Census Tract 5094.01; Santa Clara County; California,1921100,149258,06,085,509401,Santa Clara
+Census Tract 5094.03; Santa Clara County; California,710700,177847,06,085,509403,Santa Clara
+Census Tract 5094.04; Santa Clara County; California,1551800,203864,06,085,509404,Santa Clara
+Census Tract 5095; Santa Clara County; California,2000001,178892,06,085,509500,Santa Clara
+Census Tract 5096; Santa Clara County; California,2000001,188676,06,085,509600,Santa Clara
+Census Tract 5097; Santa Clara County; California,2000001,209607,06,085,509700,Santa Clara
+Census Tract 5098.01; Santa Clara County; California,2000001,167957,06,085,509801,Santa Clara
+Census Tract 5098.02; Santa Clara County; California,2000001,220694,06,085,509802,Santa Clara
+Census Tract 5099.01; Santa Clara County; California,2000001,250001,06,085,509901,Santa Clara
+Census Tract 5099.02; Santa Clara County; California,2000001,222955,06,085,509902,Santa Clara
+Census Tract 5100.01; Santa Clara County; California,2000001,250001,06,085,510001,Santa Clara
+Census Tract 5100.02; Santa Clara County; California,2000001,250001,06,085,510002,Santa Clara
+Census Tract 5101; Santa Clara County; California,2000001,250001,06,085,510100,Santa Clara
+Census Tract 5102; Santa Clara County; California,2000001,250001,06,085,510200,Santa Clara
+Census Tract 5103; Santa Clara County; California,2000001,250001,06,085,510300,Santa Clara
+Census Tract 5104; Santa Clara County; California,2000001,250001,06,085,510400,Santa Clara
+Census Tract 5105; Santa Clara County; California,2000001,250001,06,085,510500,Santa Clara
+Census Tract 5106; Santa Clara County; California,2000001,198068,06,085,510600,Santa Clara
+Census Tract 5107; Santa Clara County; California,2000001,182266,06,085,510700,Santa Clara
+Census Tract 5108.01; Santa Clara County; California,2000001,250001,06,085,510801,Santa Clara
+Census Tract 5108.02; Santa Clara County; California,2000001,250001,06,085,510802,Santa Clara
+Census Tract 5108.03; Santa Clara County; California,2000001,250001,06,085,510803,Santa Clara
+Census Tract 5109; Santa Clara County; California,2000001,183536,06,085,510900,Santa Clara
+Census Tract 5110; Santa Clara County; California,2000001,250001,06,085,511000,Santa Clara
+Census Tract 5111; Santa Clara County; California,2000001,250001,06,085,511100,Santa Clara
+Census Tract 5112; Santa Clara County; California,2000001,250001,06,085,511200,Santa Clara
+Census Tract 5113.01; Santa Clara County; California,2000001,238750,06,085,511301,Santa Clara
+Census Tract 5113.02; Santa Clara County; California,1934700,139167,06,085,511302,Santa Clara
+Census Tract 5114; Santa Clara County; California,2000001,250001,06,085,511400,Santa Clara
+Census Tract 5115.01; Santa Clara County; California,2000001,173470,06,085,511501,Santa Clara
+Census Tract 5115.02; Santa Clara County; California,2000001,250001,06,085,511502,Santa Clara
+Census Tract 5116.08; Santa Clara County; California,-666666666,42824,06,085,511608,Santa Clara
+Census Tract 5116.09; Santa Clara County; California,1247000,148365,06,085,511609,Santa Clara
+Census Tract 5117.01; Santa Clara County; California,2000001,250001,06,085,511701,Santa Clara
+Census Tract 5117.02; Santa Clara County; California,2000001,250001,06,085,511702,Santa Clara
+Census Tract 5117.04; Santa Clara County; California,2000001,250001,06,085,511704,Santa Clara
+Census Tract 5117.05; Santa Clara County; California,2000001,250001,06,085,511705,Santa Clara
+Census Tract 5117.07; Santa Clara County; California,2000001,203068,06,085,511707,Santa Clara
+Census Tract 5118; Santa Clara County; California,1224500,196786,06,085,511800,Santa Clara
+Census Tract 5119.05; Santa Clara County; California,1711500,250001,06,085,511905,Santa Clara
+Census Tract 5119.07; Santa Clara County; California,1756600,250001,06,085,511907,Santa Clara
+Census Tract 5119.10; Santa Clara County; California,2000001,250001,06,085,511910,Santa Clara
+Census Tract 5119.11; Santa Clara County; California,1718900,167639,06,085,511911,Santa Clara
+Census Tract 5119.12; Santa Clara County; California,2000001,232214,06,085,511912,Santa Clara
+Census Tract 5119.13; Santa Clara County; California,1902800,250001,06,085,511913,Santa Clara
+Census Tract 5119.14; Santa Clara County; California,1825600,250001,06,085,511914,Santa Clara
+Census Tract 5119.15; Santa Clara County; California,1273900,81458,06,085,511915,Santa Clara
+Census Tract 5119.16; Santa Clara County; California,1637800,191735,06,085,511916,Santa Clara
+Census Tract 5119.17; Santa Clara County; California,2000001,250001,06,085,511917,Santa Clara
+Census Tract 5119.18; Santa Clara County; California,2000001,250001,06,085,511918,Santa Clara
+Census Tract 5120.01; Santa Clara County; California,1343500,205750,06,085,512001,Santa Clara
+Census Tract 5120.05; Santa Clara County; California,1355600,198012,06,085,512005,Santa Clara
+Census Tract 5120.19; Santa Clara County; California,1207100,122813,06,085,512019,Santa Clara
+Census Tract 5120.21; Santa Clara County; California,1058100,148548,06,085,512021,Santa Clara
+Census Tract 5120.22; Santa Clara County; California,398000,94495,06,085,512022,Santa Clara
+Census Tract 5120.23; Santa Clara County; California,686700,106684,06,085,512023,Santa Clara
+Census Tract 5120.24; Santa Clara County; California,1201300,136168,06,085,512024,Santa Clara
+Census Tract 5120.25; Santa Clara County; California,1338700,220962,06,085,512025,Santa Clara
+Census Tract 5120.26; Santa Clara County; California,872600,160156,06,085,512026,Santa Clara
+Census Tract 5120.27; Santa Clara County; California,1191000,106406,06,085,512027,Santa Clara
+Census Tract 5120.29; Santa Clara County; California,1161100,180725,06,085,512029,Santa Clara
+Census Tract 5120.30; Santa Clara County; California,1435300,181326,06,085,512030,Santa Clara
+Census Tract 5120.31; Santa Clara County; California,1389200,196727,06,085,512031,Santa Clara
+Census Tract 5120.32; Santa Clara County; California,1177900,173750,06,085,512032,Santa Clara
+Census Tract 5120.34; Santa Clara County; California,991900,157569,06,085,512034,Santa Clara
+Census Tract 5120.35; Santa Clara County; California,1238600,198632,06,085,512035,Santa Clara
+Census Tract 5120.36; Santa Clara County; California,1523600,138841,06,085,512036,Santa Clara
+Census Tract 5120.37; Santa Clara County; California,1305200,184333,06,085,512037,Santa Clara
+Census Tract 5120.38; Santa Clara County; California,-666666666,101308,06,085,512038,Santa Clara
+Census Tract 5120.39; Santa Clara County; California,1096000,134158,06,085,512039,Santa Clara
+Census Tract 5120.42; Santa Clara County; California,1097900,111875,06,085,512042,Santa Clara
+Census Tract 5120.43; Santa Clara County; California,849400,81984,06,085,512043,Santa Clara
+Census Tract 5120.45; Santa Clara County; California,1276900,181528,06,085,512045,Santa Clara
+Census Tract 5120.47; Santa Clara County; California,1338100,180909,06,085,512047,Santa Clara
+Census Tract 5120.52; Santa Clara County; California,834700,132699,06,085,512052,Santa Clara
+Census Tract 5120.53; Santa Clara County; California,1194800,117292,06,085,512053,Santa Clara
+Census Tract 5120.54; Santa Clara County; California,-666666666,105292,06,085,512054,Santa Clara
+Census Tract 5120.55; Santa Clara County; California,1269300,124398,06,085,512055,Santa Clara
+Census Tract 5120.56; Santa Clara County; California,1009100,123674,06,085,512056,Santa Clara
+Census Tract 5120.57; Santa Clara County; California,993700,176016,06,085,512057,Santa Clara
+Census Tract 5120.58; Santa Clara County; California,1113000,138750,06,085,512058,Santa Clara
+Census Tract 5120.59; Santa Clara County; California,1336800,176250,06,085,512059,Santa Clara
+Census Tract 5121; Santa Clara County; California,1600400,121563,06,085,512100,Santa Clara
+Census Tract 5122; Santa Clara County; California,1513600,250001,06,085,512200,Santa Clara
+Census Tract 5123.05; Santa Clara County; California,1455100,247321,06,085,512305,Santa Clara
+Census Tract 5123.07; Santa Clara County; California,1149000,148064,06,085,512307,Santa Clara
+Census Tract 5123.08; Santa Clara County; California,1637500,248750,06,085,512308,Santa Clara
+Census Tract 5123.09; Santa Clara County; California,1299400,210212,06,085,512309,Santa Clara
+Census Tract 5123.10; Santa Clara County; California,1188200,100506,06,085,512310,Santa Clara
+Census Tract 5123.11; Santa Clara County; California,1045400,139074,06,085,512311,Santa Clara
+Census Tract 5123.12; Santa Clara County; California,1058100,206208,06,085,512312,Santa Clara
+Census Tract 5123.13; Santa Clara County; California,1051300,107198,06,085,512313,Santa Clara
+Census Tract 5123.14; Santa Clara County; California,1057400,152349,06,085,512314,Santa Clara
+Census Tract 5124.01; Santa Clara County; California,1522700,197540,06,085,512401,Santa Clara
+Census Tract 5124.02; Santa Clara County; California,1510700,148833,06,085,512402,Santa Clara
+Census Tract 5125.05; Santa Clara County; California,879300,99742,06,085,512505,Santa Clara
+Census Tract 5125.09; Santa Clara County; California,1026700,184500,06,085,512509,Santa Clara
+Census Tract 5125.10; Santa Clara County; California,1076600,117083,06,085,512510,Santa Clara
+Census Tract 5125.11; Santa Clara County; California,951400,124625,06,085,512511,Santa Clara
+Census Tract 5125.12; Santa Clara County; California,956700,101793,06,085,512512,Santa Clara
+Census Tract 5125.13; Santa Clara County; California,880400,84934,06,085,512513,Santa Clara
+Census Tract 5125.14; Santa Clara County; California,1029300,111250,06,085,512514,Santa Clara
+Census Tract 5125.15; Santa Clara County; California,1210900,176250,06,085,512515,Santa Clara
+Census Tract 5125.16; Santa Clara County; California,1105300,159137,06,085,512516,Santa Clara
+Census Tract 5126.02; Santa Clara County; California,1059600,140556,06,085,512602,Santa Clara
+Census Tract 5126.03; Santa Clara County; California,948700,90139,06,085,512603,Santa Clara
+Census Tract 5126.04; Santa Clara County; California,796600,83946,06,085,512604,Santa Clara
+Census Tract 5130; Santa Clara County; California,1667600,53696,06,085,513000,Santa Clara
+Census Tract 5135; Santa Clara County; California,1239100,102750,06,085,513500,Santa Clara
+Census Tract 2501.03; Solano County; California,628200,98000,06,095,250103,Solano
+Census Tract 2501.04; Solano County; California,651000,96447,06,095,250104,Solano
+Census Tract 2501.05; Solano County; California,721500,117159,06,095,250105,Solano
+Census Tract 2501.06; Solano County; California,759200,160313,06,095,250106,Solano
+Census Tract 2502; Solano County; California,556200,75986,06,095,250200,Solano
+Census Tract 2503; Solano County; California,460600,83043,06,095,250300,Solano
+Census Tract 2504; Solano County; California,481700,91161,06,095,250400,Solano
+Census Tract 2505.01; Solano County; California,575000,101582,06,095,250501,Solano
+Census Tract 2505.02; Solano County; California,643200,107000,06,095,250502,Solano
+Census Tract 2506.01; Solano County; California,483800,93607,06,095,250601,Solano
+Census Tract 2506.04; Solano County; California,602600,133481,06,095,250604,Solano
+Census Tract 2506.05; Solano County; California,670300,132647,06,095,250605,Solano
+Census Tract 2507.01; Solano County; California,-666666666,59474,06,095,250701,Solano
+Census Tract 2508.01; Solano County; California,620100,113933,06,095,250801,Solano
+Census Tract 2509; Solano County; California,350000,48300,06,095,250900,Solano
+Census Tract 2510; Solano County; California,537500,57354,06,095,251000,Solano
+Census Tract 2511; Solano County; California,470900,61250,06,095,251100,Solano
+Census Tract 2512; Solano County; California,559400,87050,06,095,251200,Solano
+Census Tract 2513; Solano County; California,618800,118983,06,095,251300,Solano
+Census Tract 2514; Solano County; California,608600,77538,06,095,251400,Solano
+Census Tract 2515; Solano County; California,582800,57924,06,095,251500,Solano
+Census Tract 2516; Solano County; California,584500,53466,06,095,251600,Solano
+Census Tract 2517.01; Solano County; California,527700,55337,06,095,251701,Solano
+Census Tract 2517.02; Solano County; California,380500,92708,06,095,251702,Solano
+Census Tract 2518.02; Solano County; California,340000,48883,06,095,251802,Solano
+Census Tract 2518.03; Solano County; California,473800,96694,06,095,251803,Solano
+Census Tract 2518.04; Solano County; California,608000,116429,06,095,251804,Solano
+Census Tract 2519.01; Solano County; California,548200,92992,06,095,251901,Solano
+Census Tract 2519.02; Solano County; California,507500,97800,06,095,251902,Solano
+Census Tract 2519.03; Solano County; California,581500,91052,06,095,251903,Solano
+Census Tract 2520; Solano County; California,680600,91812,06,095,252000,Solano
+Census Tract 2521.02; Solano County; California,625900,92488,06,095,252102,Solano
+Census Tract 2521.03; Solano County; California,656600,75655,06,095,252103,Solano
+Census Tract 2521.04; Solano County; California,929200,173950,06,095,252104,Solano
+Census Tract 2521.05; Solano County; California,810500,136736,06,095,252105,Solano
+Census Tract 2521.06; Solano County; California,857100,118411,06,095,252106,Solano
+Census Tract 2521.07; Solano County; California,779300,96406,06,095,252107,Solano
+Census Tract 2521.08; Solano County; California,821200,163889,06,095,252108,Solano
+Census Tract 2522.03; Solano County; California,813100,165078,06,095,252203,Solano
+Census Tract 2522.04; Solano County; California,934500,199821,06,095,252204,Solano
+Census Tract 2522.05; Solano County; California,671000,165283,06,095,252205,Solano
+Census Tract 2522.06; Solano County; California,708600,133804,06,095,252206,Solano
+Census Tract 2523.05; Solano County; California,706300,117721,06,095,252305,Solano
+Census Tract 2523.06; Solano County; California,663900,119710,06,095,252306,Solano
+Census Tract 2523.10; Solano County; California,1015400,154107,06,095,252310,Solano
+Census Tract 2523.11; Solano County; California,776700,145610,06,095,252311,Solano
+Census Tract 2523.12; Solano County; California,605400,89464,06,095,252312,Solano
+Census Tract 2523.13; Solano County; California,676600,92143,06,095,252313,Solano
+Census Tract 2523.14; Solano County; California,540200,92708,06,095,252314,Solano
+Census Tract 2523.15; Solano County; California,620900,109522,06,095,252315,Solano
+Census Tract 2523.16; Solano County; California,572300,98393,06,095,252316,Solano
+Census Tract 2523.17; Solano County; California,698000,147491,06,095,252317,Solano
+Census Tract 2524.01; Solano County; California,425400,77150,06,095,252401,Solano
+Census Tract 2524.02; Solano County; California,498100,77679,06,095,252402,Solano
+Census Tract 2525.01; Solano County; California,446700,56574,06,095,252501,Solano
+Census Tract 2525.02; Solano County; California,448000,80000,06,095,252502,Solano
+Census Tract 2526.04; Solano County; California,478300,87823,06,095,252604,Solano
+Census Tract 2526.05; Solano County; California,518700,69615,06,095,252605,Solano
+Census Tract 2526.06; Solano County; California,474800,48868,06,095,252606,Solano
+Census Tract 2526.07; Solano County; California,457500,57938,06,095,252607,Solano
+Census Tract 2526.08; Solano County; California,441500,91401,06,095,252608,Solano
+Census Tract 2526.10; Solano County; California,479300,82500,06,095,252610,Solano
+Census Tract 2526.11; Solano County; California,443900,94773,06,095,252611,Solano
+Census Tract 2527.02; Solano County; California,567500,65833,06,095,252702,Solano
+Census Tract 2527.03; Solano County; California,567100,91490,06,095,252703,Solano
+Census Tract 2527.04; Solano County; California,521600,84063,06,095,252704,Solano
+Census Tract 2527.05; Solano County; California,596900,115547,06,095,252705,Solano
+Census Tract 2527.06; Solano County; California,616900,128833,06,095,252706,Solano
+Census Tract 2527.07; Solano County; California,485200,88250,06,095,252707,Solano
+Census Tract 2528.01; Solano County; California,-666666666,82759,06,095,252801,Solano
+Census Tract 2528.02; Solano County; California,-666666666,93393,06,095,252802,Solano
+Census Tract 2529.03; Solano County; California,1112600,127188,06,095,252903,Solano
+Census Tract 2529.04; Solano County; California,712500,113822,06,095,252904,Solano
+Census Tract 2529.08; Solano County; California,585100,98889,06,095,252908,Solano
+Census Tract 2529.09; Solano County; California,632900,158519,06,095,252909,Solano
+Census Tract 2529.10; Solano County; California,603000,136181,06,095,252910,Solano
+Census Tract 2529.11; Solano County; California,505200,62285,06,095,252911,Solano
+Census Tract 2529.12; Solano County; California,674100,167241,06,095,252912,Solano
+Census Tract 2529.13; Solano County; California,611500,111600,06,095,252913,Solano
+Census Tract 2529.14; Solano County; California,595100,114444,06,095,252914,Solano
+Census Tract 2529.15; Solano County; California,746200,185150,06,095,252915,Solano
+Census Tract 2530; Solano County; California,-666666666,-666666666,06,095,253000,Solano
+Census Tract 2531.01; Solano County; California,625200,106958,06,095,253101,Solano
+Census Tract 2531.05; Solano County; California,454300,83563,06,095,253105,Solano
+Census Tract 2531.06; Solano County; California,596100,92159,06,095,253106,Solano
+Census Tract 2531.07; Solano County; California,577400,78867,06,095,253107,Solano
+Census Tract 2531.08; Solano County; California,556900,95840,06,095,253108,Solano
+Census Tract 2532.01; Solano County; California,661600,135313,06,095,253201,Solano
+Census Tract 2532.03; Solano County; California,608200,84917,06,095,253203,Solano
+Census Tract 2532.05; Solano County; California,582400,106667,06,095,253205,Solano
+Census Tract 2532.06; Solano County; California,732100,162284,06,095,253206,Solano
+Census Tract 2532.07; Solano County; California,703000,117813,06,095,253207,Solano
+Census Tract 2532.08; Solano County; California,653700,112500,06,095,253208,Solano
+Census Tract 2533; Solano County; California,866700,103131,06,095,253300,Solano
+Census Tract 2534.02; Solano County; California,593400,101196,06,095,253402,Solano
+Census Tract 2534.03; Solano County; California,600200,104272,06,095,253403,Solano
+Census Tract 2534.04; Solano County; California,633400,103060,06,095,253404,Solano
+Census Tract 2535.01; Solano County; California,492300,81923,06,095,253501,Solano
+Census Tract 2535.02; Solano County; California,480600,99000,06,095,253502,Solano
+Census Tract 9800; Solano County; California,-666666666,-666666666,06,095,980000,Solano
+Census Tract 1501; Sonoma County; California,1583300,123177,06,097,150100,Sonoma
+Census Tract 1502.03; Sonoma County; California,989700,89859,06,097,150203,Sonoma
+Census Tract 1502.04; Sonoma County; California,1520700,128049,06,097,150204,Sonoma
+Census Tract 1502.05; Sonoma County; California,848300,106053,06,097,150205,Sonoma
+Census Tract 1502.06; Sonoma County; California,1660200,97727,06,097,150206,Sonoma
+Census Tract 1503.03; Sonoma County; California,795400,121451,06,097,150303,Sonoma
+Census Tract 1503.04; Sonoma County; California,837500,120746,06,097,150304,Sonoma
+Census Tract 1503.05; Sonoma County; California,733300,76364,06,097,150305,Sonoma
+Census Tract 1503.06; Sonoma County; California,778200,122353,06,097,150306,Sonoma
+Census Tract 1505.01; Sonoma County; California,1337000,165996,06,097,150501,Sonoma
+Census Tract 1505.02; Sonoma County; California,893500,114688,06,097,150502,Sonoma
+Census Tract 1506.01; Sonoma County; California,761600,108134,06,097,150601,Sonoma
+Census Tract 1506.02; Sonoma County; California,800200,112415,06,097,150602,Sonoma
+Census Tract 1506.03; Sonoma County; California,806000,85858,06,097,150603,Sonoma
+Census Tract 1506.07; Sonoma County; California,1052800,149250,06,097,150607,Sonoma
+Census Tract 1506.09; Sonoma County; California,617600,103750,06,097,150609,Sonoma
+Census Tract 1506.10; Sonoma County; California,890900,143324,06,097,150610,Sonoma
+Census Tract 1506.11; Sonoma County; California,963600,130350,06,097,150611,Sonoma
+Census Tract 1506.12; Sonoma County; California,926300,135240,06,097,150612,Sonoma
+Census Tract 1507.01; Sonoma County; California,948200,119219,06,097,150701,Sonoma
+Census Tract 1507.02; Sonoma County; California,1139100,140729,06,097,150702,Sonoma
+Census Tract 1508; Sonoma County; California,1119200,109737,06,097,150800,Sonoma
+Census Tract 1509.01; Sonoma County; California,793800,110078,06,097,150901,Sonoma
+Census Tract 1509.02; Sonoma County; California,1023800,118300,06,097,150902,Sonoma
+Census Tract 1510; Sonoma County; California,1094400,102104,06,097,151000,Sonoma
+Census Tract 1511; Sonoma County; California,1249000,127713,06,097,151100,Sonoma
+Census Tract 1512.03; Sonoma County; California,751500,111017,06,097,151203,Sonoma
+Census Tract 1512.04; Sonoma County; California,800000,89886,06,097,151204,Sonoma
+Census Tract 1512.05; Sonoma County; California,1117500,99594,06,097,151205,Sonoma
+Census Tract 1512.06; Sonoma County; California,696800,70409,06,097,151206,Sonoma
+Census Tract 1513.01; Sonoma County; California,574100,85117,06,097,151301,Sonoma
+Census Tract 1513.05; Sonoma County; California,561700,86406,06,097,151305,Sonoma
+Census Tract 1513.06; Sonoma County; California,447300,89511,06,097,151306,Sonoma
+Census Tract 1513.07; Sonoma County; California,761900,135380,06,097,151307,Sonoma
+Census Tract 1513.08; Sonoma County; California,803100,111822,06,097,151308,Sonoma
+Census Tract 1513.09; Sonoma County; California,775800,112446,06,097,151309,Sonoma
+Census Tract 1513.10; Sonoma County; California,609000,98094,06,097,151310,Sonoma
+Census Tract 1513.11; Sonoma County; California,798700,113125,06,097,151311,Sonoma
+Census Tract 1514.03; Sonoma County; California,782400,98571,06,097,151403,Sonoma
+Census Tract 1514.04; Sonoma County; California,603400,85556,06,097,151404,Sonoma
+Census Tract 1514.05; Sonoma County; California,207700,68070,06,097,151405,Sonoma
+Census Tract 1514.06; Sonoma County; California,590500,74875,06,097,151406,Sonoma
+Census Tract 1515.03; Sonoma County; California,1006200,176406,06,097,151503,Sonoma
+Census Tract 1515.04; Sonoma County; California,758300,147404,06,097,151504,Sonoma
+Census Tract 1515.05; Sonoma County; California,1179200,178500,06,097,151505,Sonoma
+Census Tract 1515.06; Sonoma County; California,623200,90180,06,097,151506,Sonoma
+Census Tract 1516.01; Sonoma County; California,782000,82292,06,097,151601,Sonoma
+Census Tract 1516.02; Sonoma County; California,896000,121447,06,097,151602,Sonoma
+Census Tract 1517.01; Sonoma County; California,690000,98693,06,097,151701,Sonoma
+Census Tract 1517.02; Sonoma County; California,1095100,102141,06,097,151702,Sonoma
+Census Tract 1518; Sonoma County; California,778000,138117,06,097,151800,Sonoma
+Census Tract 1519; Sonoma County; California,623500,76034,06,097,151900,Sonoma
+Census Tract 1520; Sonoma County; California,750000,76458,06,097,152000,Sonoma
+Census Tract 1521; Sonoma County; California,668800,103650,06,097,152100,Sonoma
+Census Tract 1522.01; Sonoma County; California,700800,92444,06,097,152201,Sonoma
+Census Tract 1522.03; Sonoma County; California,883600,76168,06,097,152203,Sonoma
+Census Tract 1522.04; Sonoma County; California,644300,92744,06,097,152204,Sonoma
+Census Tract 1522.05; Sonoma County; California,918500,143817,06,097,152205,Sonoma
+Census Tract 1523; Sonoma County; California,913000,166650,06,097,152300,Sonoma
+Census Tract 1524.01; Sonoma County; California,1414600,198860,06,097,152401,Sonoma
+Census Tract 1524.02; Sonoma County; California,964800,127569,06,097,152402,Sonoma
+Census Tract 1525.01; Sonoma County; California,774700,131855,06,097,152501,Sonoma
+Census Tract 1525.02; Sonoma County; California,635300,89600,06,097,152502,Sonoma
+Census Tract 1526.01; Sonoma County; California,1004500,158971,06,097,152601,Sonoma
+Census Tract 1526.02; Sonoma County; California,879100,87969,06,097,152602,Sonoma
+Census Tract 1527.01; Sonoma County; California,457700,90000,06,097,152701,Sonoma
+Census Tract 1527.02; Sonoma County; California,969300,113772,06,097,152702,Sonoma
+Census Tract 1528.01; Sonoma County; California,816400,100139,06,097,152801,Sonoma
+Census Tract 1528.03; Sonoma County; California,454700,80893,06,097,152803,Sonoma
+Census Tract 1528.04; Sonoma County; California,434000,60531,06,097,152804,Sonoma
+Census Tract 1529.03; Sonoma County; California,526100,82351,06,097,152903,Sonoma
+Census Tract 1529.04; Sonoma County; California,717200,131688,06,097,152904,Sonoma
+Census Tract 1529.05; Sonoma County; California,652000,107625,06,097,152905,Sonoma
+Census Tract 1529.06; Sonoma County; California,826500,132132,06,097,152906,Sonoma
+Census Tract 1530.01; Sonoma County; California,681900,82396,06,097,153001,Sonoma
+Census Tract 1530.02; Sonoma County; California,511200,88413,06,097,153002,Sonoma
+Census Tract 1530.03; Sonoma County; California,478600,70117,06,097,153003,Sonoma
+Census Tract 1530.05; Sonoma County; California,736200,99646,06,097,153005,Sonoma
+Census Tract 1530.06; Sonoma County; California,621700,99272,06,097,153006,Sonoma
+Census Tract 1531.02; Sonoma County; California,611400,75000,06,097,153102,Sonoma
+Census Tract 1531.03; Sonoma County; California,626200,69596,06,097,153103,Sonoma
+Census Tract 1531.04; Sonoma County; California,524200,73373,06,097,153104,Sonoma
+Census Tract 1532.01; Sonoma County; California,669000,116694,06,097,153201,Sonoma
+Census Tract 1532.02; Sonoma County; California,800700,81719,06,097,153202,Sonoma
+Census Tract 1533.01; Sonoma County; California,651300,97375,06,097,153301,Sonoma
+Census Tract 1533.02; Sonoma County; California,689600,98365,06,097,153302,Sonoma
+Census Tract 1534.03; Sonoma County; California,927800,93250,06,097,153403,Sonoma
+Census Tract 1534.04; Sonoma County; California,1060600,89881,06,097,153404,Sonoma
+Census Tract 1534.05; Sonoma County; California,935700,99737,06,097,153405,Sonoma
+Census Tract 1534.06; Sonoma County; California,841600,98750,06,097,153406,Sonoma
+Census Tract 1535.01; Sonoma County; California,1064000,110115,06,097,153501,Sonoma
+Census Tract 1535.02; Sonoma County; California,1170700,161458,06,097,153502,Sonoma
+Census Tract 1536.01; Sonoma County; California,871100,101049,06,097,153601,Sonoma
+Census Tract 1536.02; Sonoma County; California,1418900,184219,06,097,153602,Sonoma
+Census Tract 1537.05; Sonoma County; California,759700,120938,06,097,153705,Sonoma
+Census Tract 1537.07; Sonoma County; California,638300,86964,06,097,153707,Sonoma
+Census Tract 1537.08; Sonoma County; California,629500,71549,06,097,153708,Sonoma
+Census Tract 1537.09; Sonoma County; California,722100,105304,06,097,153709,Sonoma
+Census Tract 1537.10; Sonoma County; California,578500,86944,06,097,153710,Sonoma
+Census Tract 1537.11; Sonoma County; California,739000,94800,06,097,153711,Sonoma
+Census Tract 1537.12; Sonoma County; California,1049500,101402,06,097,153712,Sonoma
+Census Tract 1538.04; Sonoma County; California,831600,165109,06,097,153804,Sonoma
+Census Tract 1538.06; Sonoma County; California,871300,115884,06,097,153806,Sonoma
+Census Tract 1538.07; Sonoma County; California,818300,144063,06,097,153807,Sonoma
+Census Tract 1538.08; Sonoma County; California,497500,75798,06,097,153808,Sonoma
+Census Tract 1538.09; Sonoma County; California,830800,132500,06,097,153809,Sonoma
+Census Tract 1538.10; Sonoma County; California,732000,147986,06,097,153810,Sonoma
+Census Tract 1538.11; Sonoma County; California,866400,151182,06,097,153811,Sonoma
+Census Tract 1539.02; Sonoma County; California,930800,95833,06,097,153902,Sonoma
+Census Tract 1539.03; Sonoma County; California,1073900,106014,06,097,153903,Sonoma
+Census Tract 1539.04; Sonoma County; California,868100,98824,06,097,153904,Sonoma
+Census Tract 1539.05; Sonoma County; California,1059200,121436,06,097,153905,Sonoma
+Census Tract 1540; Sonoma County; California,1855800,125208,06,097,154000,Sonoma
+Census Tract 1541; Sonoma County; California,1377700,127794,06,097,154100,Sonoma
+Census Tract 1542.01; Sonoma County; California,615300,88281,06,097,154201,Sonoma
+Census Tract 1542.02; Sonoma County; California,636800,120240,06,097,154202,Sonoma
+Census Tract 1543.04; Sonoma County; California,742500,67245,06,097,154304,Sonoma
+Census Tract 1543.05; Sonoma County; California,1458300,182500,06,097,154305,Sonoma
+Census Tract 1543.06; Sonoma County; California,1154900,116167,06,097,154306,Sonoma
+Census Tract 1543.07; Sonoma County; California,1342400,120417,06,097,154307,Sonoma
+Census Tract 1543.08; Sonoma County; California,1297300,130667,06,097,154308,Sonoma
+Census Tract 9901; Sonoma County; California,-666666666,-666666666,06,097,990100,Sonoma
